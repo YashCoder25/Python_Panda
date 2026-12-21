@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerID,Product,Category,Region,City,Quantity,UnitPrice,DiscountPct,Revenue,PaymentMethod
+ORD00107,01-01-2025,CUST0108,Bluetooth Speaker,Electronics,East,Bhubaneswar,2,38.93,0,77.86,Cash
+ORD00494,01-01-2025,CUST0235,Storage Box,Home & Kitchen,North,Jaipur,1,17.26,10,15.53,Net Banking
+ORD00875,01-01-2025,CUST0086,Water Bottle,Accessories,East,Kolkata,1,13.7,10,12.33,UPI
+ORD00632,02-01-2025,CUST0154,Notebook,Stationery,West,Pune,3,3.39,0,10.17,UPI
+ORD00370,03-01-2025,CUST0113,Desk Organizer,Stationery,West,Surat,2,11.68,0,23.36,UPI
+ORD00158,06-01-2025,CUST0035,Desk Organizer,Stationery,West,Surat,2,12.57,15,21.37,Cash
+ORD00492,06-01-2025,CUST0011,Backpack,Accessories,West,Surat,3,26.94,0,80.82,UPI
+ORD00945,08-01-2025,CUST0028,Ball Pen Pack,Stationery,West,Surat,4,2.69,5,10.22,Net Banking
+ORD00030,10-01-2025,CUST0031,Casual Shoes,Footwear,West,Ahmedabad,1,50.82,10,45.74,Card
+ORD00813,11-01-2025,CUST0224,Jeans,Clothing,North,Delhi,1,39.95,10,35.96,Card
+ORD00976,11-01-2025,CUST0124,Cotton T-Shirt,Clothing,North,Lucknow,5,15.29,10,68.8,Card
+ORD00368,12-01-2025,CUST0137,Desk Organizer,Stationery,East,Bhubaneswar,3,12.48,15,31.82,Card
+ORD00596,14-01-2025,CUST0241,Cotton T-Shirt,Clothing,West,Ahmedabad,2,15.09,5,28.67,Card
+ORD00150,15-01-2025,CUST0216,Ball Pen Pack,Stationery,South,Kochi,2,2.66,10,4.79,UPI
+ORD00085,18-01-2025,CUST0150,Notebook,Stationery,West,Surat,6,3.47,0,20.82,UPI
+ORD00305,18-01-2025,CUST0233,Storage Box,Home & Kitchen,West,Mumbai,1,16.66,20,13.33,Card
+ORD00366,18-01-2025,CUST0155,Yoga Mat,Sports,South,Kochi,1,21.87,0,21.87,Card
+ORD00652,18-01-2025,CUST0069,Desk Organizer,Stationery,South,Bengaluru,4,12.94,0,51.76,Cash
+ORD00189,19-01-2025,CUST0117,Keyboard,Electronics,North,Delhi,4,33.8,5,128.44,UPI
+ORD00897,19-01-2025,CUST0165,Jeans,Clothing,North,Chandigarh,1,43.53,0,43.53,Cash
+ORD00060,21-01-2025,CUST0050,Running Shoes,Footwear,East,Guwahati,1,64.12,10,57.71,Net Banking
+ORD00521,22-01-2025,CUST0189,Cotton T-Shirt,Clothing,West,Pune,5,14.22,0,71.1,UPI
+ORD00289,23-01-2025,CUST0028,Backpack,Accessories,West,Ahmedabad,3,27.43,10,74.06,UPI
+ORD00547,23-01-2025,CUST0082,Coffee Mug,Home & Kitchen,North,Delhi,4,9.57,0,38.28,Net Banking
+ORD00888,24-01-2025,CUST0062,Wrist Watch,Accessories,East,Guwahati,4,73.58,5,279.6,UPI
+ORD00358,25-01-2025,CUST0070,Bluetooth Speaker,Electronics,North,Chandigarh,3,41.81,15,106.62,UPI
+ORD00061,26-01-2025,CUST0201,Casual Shoes,Footwear,South,Kochi,1,50.13,5,47.62,UPI
+ORD00070,26-01-2025,CUST0144,Casual Shoes,Footwear,West,Surat,2,53.78,0,107.56,Card
+ORD00104,26-01-2025,CUST0062,USB-C Hub,Electronics,North,Delhi,8,42.14,0,337.12,UPI
+ORD00936,26-01-2025,CUST0216,Yoga Mat,Sports,East,Bhubaneswar,3,22.78,0,68.34,UPI
+ORD00850,27-01-2025,CUST0093,Running Shoes,Footwear,South,Hyderabad,1,63.18,10,56.86,Card
+ORD00528,28-01-2025,CUST0188,Table Lamp,Home & Kitchen,North,Delhi,3,25.24,5,71.93,UPI
+ORD00549,29-01-2025,CUST0161,Yoga Mat,Sports,South,Kochi,4,21.24,10,76.46,Card
+ORD00733,30-01-2025,CUST0245,Coffee Mug,Home & Kitchen,North,Chandigarh,2,9.07,15,15.42,UPI
+ORD00293,31-01-2025,CUST0085,Cotton T-Shirt,Clothing,East,Guwahati,2,15.11,0,30.22,Net Banking
+ORD00329,31-01-2025,CUST0190,Storage Box,Home & Kitchen,South,Chennai,1,16.59,20,13.27,UPI
+ORD00856,31-01-2025,CUST0028,Coffee Mug,Home & Kitchen,North,Chandigarh,2,10.18,5,19.34,Card
+ORD00080,01-02-2025,CUST0147,Casual Shoes,Footwear,East,Guwahati,1,52.2,5,49.59,Card
+ORD00288,03-02-2025,CUST0104,USB-C Hub,Electronics,South,Hyderabad,2,42.41,5,80.58,Card
+ORD00443,03-02-2025,CUST0043,Casual Shoes,Footwear,North,Delhi,1,53.05,0,53.05,Net Banking
+ORD00473,03-02-2025,CUST0018,Ball Pen Pack,Stationery,South,Chennai,1,2.59,5,2.46,Net Banking
+ORD00529,03-02-2025,CUST0062,Coffee Mug,Home & Kitchen,West,Surat,1,9.39,15,7.98,Card
+ORD00397,04-02-2025,CUST0129,Bluetooth Speaker,Electronics,East,Patna,4,38.09,10,137.12,UPI
+ORD00173,05-02-2025,CUST0105,Wrist Watch,Accessories,West,Mumbai,3,74.83,0,224.49,Cash
+ORD00753,05-02-2025,CUST0123,Notebook,Stationery,North,Delhi,2,3.71,15,6.31,Net Banking
+ORD00118,06-02-2025,CUST0210,Cotton T-Shirt,Clothing,West,Ahmedabad,3,14.51,10,39.18,UPI
+ORD00213,06-02-2025,CUST0119,Storage Box,Home & Kitchen,South,Chennai,10,15.92,15,135.32,UPI
+ORD00295,06-02-2025,CUST0023,Headphones,Electronics,West,Surat,8,56.79,5,431.6,UPI
+ORD00727,06-02-2025,CUST0105,Desk Organizer,Stationery,North,Lucknow,6,11.83,10,63.88,Net Banking
+ORD00911,06-02-2025,CUST0052,Notebook,Stationery,East,Patna,8,3.61,0,28.88,UPI
+ORD00166,07-02-2025,CUST0009,Wrist Watch,Accessories,West,Surat,1,74.24,10,66.82,Card
+ORD00631,07-02-2025,CUST0194,Storage Box,Home & Kitchen,North,Lucknow,4,15.11,0,60.44,Card
+ORD00663,07-02-2025,CUST0056,Yoga Mat,Sports,South,Kochi,2,22.67,0,45.34,UPI
+ORD00404,08-02-2025,CUST0117,Storage Box,Home & Kitchen,South,Bengaluru,8,17.23,10,124.06,UPI
+ORD00732,08-02-2025,CUST0108,Casual Shoes,Footwear,South,Bengaluru,2,55.06,0,110.12,Card
+ORD00815,08-02-2025,CUST0190,Coffee Mug,Home & Kitchen,East,Guwahati,5,8.89,0,44.45,Card
+ORD00999,08-02-2025,CUST0065,Jeans,Clothing,North,Delhi,1,39.03,0,39.03,Net Banking
+ORD00074,09-02-2025,CUST0079,Jeans,Clothing,East,Patna,2,40.89,0,81.78,Cash
+ORD00062,10-02-2025,CUST0175,Headphones,Electronics,East,Guwahati,4,63.04,10,226.94,Cash
+ORD00449,10-02-2025,CUST0044,Coffee Mug,Home & Kitchen,East,Patna,4,9.31,0,37.24,Net Banking
+ORD00321,13-02-2025,CUST0050,Jeans,Clothing,West,Surat,2,40.35,0,80.7,UPI
+ORD00530,13-02-2025,CUST0110,Wrist Watch,Accessories,South,Kochi,1,72.98,10,65.68,Cash
+ORD00964,13-02-2025,CUST0153,Ball Pen Pack,Stationery,North,Jaipur,1,2.62,0,2.62,Card
+ORD00459,14-02-2025,CUST0176,Headphones,Electronics,West,Surat,1,55.18,0,55.18,Cash
+ORD00751,14-02-2025,CUST0219,Table Lamp,Home & Kitchen,North,Chandigarh,1,28.31,10,25.48,Card
+ORD00201,15-02-2025,CUST0072,Yoga Mat,Sports,North,Chandigarh,8,21.33,0,170.64,Net Banking
+ORD00207,15-02-2025,CUST0135,Casual Shoes,Footwear,West,Mumbai,1,54.59,15,46.4,Card
+ORD00272,16-02-2025,CUST0213,Table Lamp,Home & Kitchen,West,Surat,1,27.35,0,27.35,UPI
+ORD00098,17-02-2025,CUST0159,Keyboard,Electronics,North,Lucknow,1,29.53,5,28.05,UPI
+ORD00175,17-02-2025,CUST0162,Jeans,Clothing,South,Kochi,1,40.07,15,34.06,UPI
+ORD00319,17-02-2025,CUST0164,Storage Box,Home & Kitchen,South,Hyderabad,1,16.39,0,16.39,UPI
+ORD00801,18-02-2025,CUST0140,Backpack,Accessories,North,Jaipur,6,29.84,5,170.09,UPI
+ORD00992,18-02-2025,CUST0138,Storage Box,Home & Kitchen,North,Chandigarh,2,16.53,5,31.41,Card
+ORD00220,19-02-2025,CUST0204,USB-C Hub,Electronics,South,Bengaluru,2,47.03,10,84.65,UPI
+ORD00335,19-02-2025,CUST0073,Table Lamp,Home & Kitchen,North,Lucknow,1,25.14,10,22.63,Card
+ORD00253,20-02-2025,CUST0207,Desk Organizer,Stationery,West,Pune,10,11.18,0,111.8,Card
+ORD00711,20-02-2025,CUST0103,Jeans,Clothing,South,Chennai,2,44.51,5,84.57,UPI
+ORD00745,22-02-2025,CUST0228,Cotton T-Shirt,Clothing,West,Ahmedabad,2,14.39,20,23.02,UPI
+ORD00486,23-02-2025,CUST0018,Running Shoes,Footwear,East,Guwahati,1,70.09,10,63.08,Cash
+ORD00614,23-02-2025,CUST0112,Bluetooth Speaker,Electronics,West,Surat,3,40.93,0,122.79,Card
+ORD00655,23-02-2025,CUST0246,Coffee Mug,Home & Kitchen,North,Chandigarh,3,9.94,15,25.35,Card
+ORD00683,23-02-2025,CUST0164,Hoodie,Clothing,West,Ahmedabad,2,32.66,0,65.32,UPI
+ORD00831,23-02-2025,CUST0199,Hoodie,Clothing,North,Chandigarh,3,36.21,5,103.2,UPI
+ORD00896,23-02-2025,CUST0116,Bluetooth Speaker,Electronics,South,Kochi,4,36.11,0,144.44,UPI
+ORD00331,26-02-2025,CUST0072,Jeans,Clothing,East,Kolkata,2,39.85,0,79.7,UPI
+ORD00937,26-02-2025,CUST0037,Casual Shoes,Footwear,South,Hyderabad,1,52.97,15,45.02,Cash
+ORD00079,27-02-2025,CUST0038,Ball Pen Pack,Stationery,North,Lucknow,4,2.77,5,10.53,UPI
+ORD00523,01-03-2025,CUST0015,Running Shoes,Footwear,West,Pune,1,67.1,15,57.03,UPI
+ORD00667,01-03-2025,CUST0086,Bluetooth Speaker,Electronics,North,Lucknow,3,38.43,10,103.76,Cash
+ORD00430,02-03-2025,CUST0020,Keyboard,Electronics,South,Chennai,4,32.46,0,129.84,Cash
+ORD00013,06-03-2025,CUST0126,USB-C Hub,Electronics,West,Ahmedabad,4,44.73,0,178.92,UPI
+ORD00893,07-03-2025,CUST0095,Wrist Watch,Accessories,West,Surat,6,80.56,5,459.19,Cash
+ORD00186,09-03-2025,CUST0054,Wrist Watch,Accessories,North,Lucknow,1,77.68,0,77.68,Card
+ORD00263,09-03-2025,CUST0184,USB-C Hub,Electronics,West,Pune,1,44.51,10,40.06,UPI
+ORD00870,10-03-2025,CUST0088,Casual Shoes,Footwear,West,Ahmedabad,4,53.93,0,215.72,Card
+ORD00347,11-03-2025,CUST0173,Jeans,Clothing,South,Bengaluru,6,43.52,0,261.12,Card
+ORD00135,13-03-2025,CUST0104,Cotton T-Shirt,Clothing,East,Patna,1,15.83,0,15.83,UPI
+ORD00424,13-03-2025,CUST0081,Casual Shoes,Footwear,East,Bhubaneswar,3,51.9,5,147.91,UPI
+ORD00466,14-03-2025,CUST0020,Keyboard,Electronics,South,Bengaluru,2,32.33,0,64.66,Card
+ORD00788,14-03-2025,CUST0028,Water Bottle,Accessories,North,Jaipur,3,13.93,0,41.79,Net Banking
+ORD00747,15-03-2025,CUST0002,Backpack,Accessories,West,Surat,2,27.74,0,55.48,UPI
+ORD00084,16-03-2025,CUST0045,Wrist Watch,Accessories,North,Jaipur,2,80.01,10,144.02,UPI
+ORD00749,18-03-2025,CUST0074,Desk Organizer,Stationery,West,Ahmedabad,2,12.12,0,24.24,UPI
+ORD00035,19-03-2025,CUST0133,Table Lamp,Home & Kitchen,West,Mumbai,5,28.28,0,141.4,Card
+ORD00504,20-03-2025,CUST0028,Jeans,Clothing,East,Patna,2,42.04,5,79.88,UPI
+ORD00161,21-03-2025,CUST0139,Water Bottle,Accessories,South,Hyderabad,5,13.28,5,63.08,Card
+ORD00554,21-03-2025,CUST0001,Bluetooth Speaker,Electronics,West,Surat,1,42.11,0,42.11,Net Banking
+ORD00781,21-03-2025,CUST0203,Storage Box,Home & Kitchen,South,Chennai,1,16.61,0,16.61,Cash
+ORD00441,23-03-2025,CUST0080,Headphones,Electronics,West,Pune,3,61.65,10,166.45,UPI
+ORD00398,25-03-2025,CUST0055,Water Bottle,Accessories,West,Mumbai,1,14.31,0,14.31,Card
+ORD00871,25-03-2025,CUST0094,Keyboard,Electronics,West,Pune,3,32.55,20,78.12,UPI
+ORD00994,27-03-2025,CUST0073,Desk Organizer,Stationery,East,Bhubaneswar,3,12.42,5,35.4,Card
+ORD00860,28-03-2025,CUST0186,Wrist Watch,Accessories,South,Hyderabad,1,70.88,15,60.25,Net Banking
+ORD00180,29-03-2025,CUST0132,Backpack,Accessories,South,Hyderabad,5,29.14,10,131.13,Net Banking
+ORD00692,29-03-2025,CUST0069,Jeans,Clothing,West,Pune,1,44.55,5,42.32,UPI
+ORD00621,30-03-2025,CUST0238,Wireless Mouse,Electronics,West,Mumbai,3,17.71,10,47.82,Cash
+ORD00002,02-04-2025,CUST0161,Wrist Watch,Accessories,South,Kochi,2,73.45,15,124.86,Cash
+ORD00783,02-04-2025,CUST0250,Keyboard,Electronics,South,Hyderabad,1,31.75,5,30.16,UPI
+ORD00006,03-04-2025,CUST0110,Water Bottle,Accessories,West,Ahmedabad,2,13.39,10,24.1,Cash
+ORD00144,03-04-2025,CUST0231,Hoodie,Clothing,North,Delhi,1,35.74,0,35.74,UPI
+ORD00151,03-04-2025,CUST0169,Bluetooth Speaker,Electronics,South,Chennai,2,36.75,0,73.5,Net Banking
+ORD00500,03-04-2025,CUST0099,Desk Organizer,Stationery,South,Chennai,5,12.42,10,55.89,Cash
+ORD00778,03-04-2025,CUST0241,Keyboard,Electronics,West,Mumbai,5,33.63,10,151.34,UPI
+ORD00301,04-04-2025,CUST0178,Ball Pen Pack,Stationery,South,Bengaluru,4,3,5,11.4,Card
+ORD00463,05-04-2025,CUST0081,Wireless Mouse,Electronics,West,Pune,8,17.86,0,142.88,Cash
+ORD00669,05-04-2025,CUST0012,Backpack,Accessories,West,Ahmedabad,1,29.68,20,23.74,Cash
+ORD00900,05-04-2025,CUST0070,Storage Box,Home & Kitchen,East,Guwahati,4,16.78,10,60.41,Net Banking
+ORD00599,06-04-2025,CUST0181,Casual Shoes,Footwear,West,Mumbai,1,53.94,0,53.94,Card
+ORD00845,06-04-2025,CUST0069,Hoodie,Clothing,West,Pune,8,32.79,5,249.2,UPI
+ORD00866,06-04-2025,CUST0159,Casual Shoes,Footwear,West,Pune,3,56.66,15,144.48,UPI
+ORD00237,07-04-2025,CUST0212,Notebook,Stationery,West,Mumbai,8,3.45,0,27.6,UPI
+ORD00482,07-04-2025,CUST0214,Desk Organizer,Stationery,South,Kochi,2,12.75,0,25.5,UPI
+ORD00844,09-04-2025,CUST0159,Cotton T-Shirt,Clothing,West,Pune,4,14.92,15,50.73,Card
+ORD00045,10-04-2025,CUST0092,Keyboard,Electronics,West,Mumbai,2,31.57,0,63.14,UPI
+ORD00562,10-04-2025,CUST0128,Keyboard,Electronics,South,Bengaluru,6,32.16,5,183.31,UPI
+ORD00569,10-04-2025,CUST0111,Table Lamp,Home & Kitchen,West,Pune,2,27.66,0,55.32,Card
+ORD00980,10-04-2025,CUST0054,Ball Pen Pack,Stationery,North,Chandigarh,2,2.68,0,5.36,UPI
+ORD00433,11-04-2025,CUST0095,Backpack,Accessories,West,Pune,1,29.61,5,28.13,Cash
+ORD00511,11-04-2025,CUST0097,Yoga Mat,Sports,South,Hyderabad,2,21.81,0,43.62,Cash
+ORD00373,13-04-2025,CUST0088,USB-C Hub,Electronics,West,Surat,3,43.07,10,116.29,Cash
+ORD00516,13-04-2025,CUST0165,Wrist Watch,Accessories,West,Mumbai,1,71.39,0,71.39,UPI
+ORD00558,13-04-2025,CUST0094,Backpack,Accessories,West,Surat,5,28.92,5,137.37,Card
+ORD00019,14-04-2025,CUST0232,Table Lamp,Home & Kitchen,West,Mumbai,1,27.38,0,27.38,Card
+ORD00768,14-04-2025,CUST0163,Coffee Mug,Home & Kitchen,West,Surat,10,8.79,5,83.5,Card
+ORD00038,15-04-2025,CUST0231,Desk Organizer,Stationery,North,Lucknow,5,11.64,0,58.2,UPI
+ORD00460,15-04-2025,CUST0071,Table Lamp,Home & Kitchen,North,Lucknow,4,26.37,0,105.48,UPI
+ORD00931,16-04-2025,CUST0118,Wireless Mouse,Electronics,South,Bengaluru,1,19.25,0,19.25,Cash
+ORD00122,17-04-2025,CUST0215,Water Bottle,Accessories,South,Kochi,8,13.28,0,106.24,Net Banking
+ORD00675,17-04-2025,CUST0154,Ball Pen Pack,Stationery,North,Lucknow,2,2.82,0,5.64,UPI
+ORD00698,17-04-2025,CUST0215,Coffee Mug,Home & Kitchen,North,Chandigarh,3,9.66,0,28.98,Cash
+ORD00795,17-04-2025,CUST0044,Notebook,Stationery,South,Chennai,6,3.42,0,20.52,Net Banking
+ORD00285,18-04-2025,CUST0018,Wrist Watch,Accessories,East,Bhubaneswar,1,77.09,0,77.09,UPI
+ORD00721,18-04-2025,CUST0250,Headphones,Electronics,West,Surat,2,58.04,0,116.08,UPI
+ORD00039,20-04-2025,CUST0044,Coffee Mug,Home & Kitchen,West,Surat,1,8.77,0,8.77,UPI
+ORD00384,20-04-2025,CUST0060,Notebook,Stationery,East,Bhubaneswar,3,3.38,10,9.13,Card
+ORD00264,21-04-2025,CUST0082,Yoga Mat,Sports,North,Delhi,8,20.83,10,149.98,Card
+ORD00490,21-04-2025,CUST0232,Ball Pen Pack,Stationery,North,Chandigarh,3,2.61,15,6.66,Cash
+ORD00613,22-04-2025,CUST0152,Casual Shoes,Footwear,East,Guwahati,6,51.55,20,247.44,UPI
+ORD00820,22-04-2025,CUST0229,Hoodie,Clothing,East,Kolkata,8,35.63,10,256.54,UPI
+ORD00668,23-04-2025,CUST0166,Table Lamp,Home & Kitchen,West,Surat,2,24.99,0,49.98,UPI
+ORD00446,24-04-2025,CUST0041,Bluetooth Speaker,Electronics,South,Hyderabad,3,37.57,0,112.71,UPI
+ORD00722,24-04-2025,CUST0140,Yoga Mat,Sports,South,Chennai,10,21.03,5,199.78,UPI
+ORD00833,24-04-2025,CUST0198,Water Bottle,Accessories,North,Chandigarh,3,13.44,5,38.3,Card
+ORD00137,26-04-2025,CUST0130,Notebook,Stationery,West,Mumbai,8,3.72,10,26.78,Card
+ORD00238,26-04-2025,CUST0230,Keyboard,Electronics,West,Mumbai,3,33.45,0,100.35,Cash
+ORD00139,27-04-2025,CUST0008,USB-C Hub,Electronics,East,Guwahati,3,42.9,0,128.7,UPI
+ORD00195,27-04-2025,CUST0011,Coffee Mug,Home & Kitchen,South,Bengaluru,3,9.31,5,26.53,UPI
+ORD00654,27-04-2025,CUST0206,Jeans,Clothing,East,Bhubaneswar,2,44.34,0,88.68,UPI
+ORD00840,29-04-2025,CUST0179,Keyboard,Electronics,West,Surat,2,32.55,0,65.1,UPI
+ORD00167,30-04-2025,CUST0135,Ball Pen Pack,Stationery,South,Hyderabad,1,2.96,15,2.52,Cash
+ORD00390,30-04-2025,CUST0099,Backpack,Accessories,North,Delhi,4,29.28,0,117.12,Cash
+ORD00313,02-05-2025,CUST0233,Coffee Mug,Home & Kitchen,North,Delhi,5,9.63,0,48.15,UPI
+ORD00744,02-05-2025,CUST0014,Jeans,Clothing,West,Ahmedabad,2,39.78,0,79.56,Net Banking
+ORD00051,03-05-2025,CUST0131,Bluetooth Speaker,Electronics,South,Hyderabad,3,39.45,5,112.43,Cash
+ORD00740,05-05-2025,CUST0127,Cotton T-Shirt,Clothing,West,Surat,1,14.26,0,14.26,Card
+ORD00170,06-05-2025,CUST0035,Bluetooth Speaker,Electronics,West,Ahmedabad,5,38.37,20,153.48,Card
+ORD00229,06-05-2025,CUST0036,Cotton T-Shirt,Clothing,West,Ahmedabad,5,14.44,15,61.37,Card
+ORD00585,08-05-2025,CUST0047,Table Lamp,Home & Kitchen,West,Mumbai,1,28.14,15,23.92,UPI
+ORD00041,10-05-2025,CUST0105,Water Bottle,Accessories,West,Ahmedabad,1,13.44,5,12.77,UPI
+ORD00439,10-05-2025,CUST0242,Table Lamp,Home & Kitchen,North,Chandigarh,4,26.78,0,107.12,Cash
+ORD00425,11-05-2025,CUST0233,Yoga Mat,Sports,North,Jaipur,2,22.53,0,45.06,Card
+ORD00402,12-05-2025,CUST0174,Hoodie,Clothing,South,Bengaluru,1,32.45,15,27.58,UPI
+ORD00573,12-05-2025,CUST0154,Coffee Mug,Home & Kitchen,North,Delhi,2,8.97,0,17.94,UPI
+ORD00103,13-05-2025,CUST0239,Water Bottle,Accessories,South,Chennai,3,13.11,10,35.4,Card
+ORD00603,13-05-2025,CUST0172,Keyboard,Electronics,North,Jaipur,3,29.8,20,71.52,UPI
+ORD00887,13-05-2025,CUST0073,Water Bottle,Accessories,North,Delhi,1,14.4,0,14.4,UPI
+ORD00686,14-05-2025,CUST0110,Yoga Mat,Sports,West,Pune,2,23.21,10,41.78,UPI
+ORD00211,15-05-2025,CUST0128,Hoodie,Clothing,East,Kolkata,1,34.99,5,33.24,UPI
+ORD00878,16-05-2025,CUST0154,Table Lamp,Home & Kitchen,North,Jaipur,1,25.25,10,22.73,Card
+ORD00470,17-05-2025,CUST0023,Bluetooth Speaker,Electronics,West,Surat,3,39.8,5,113.43,UPI
+ORD00564,17-05-2025,CUST0053,Jeans,Clothing,West,Mumbai,3,39.83,15,101.57,UPI
+ORD00789,18-05-2025,CUST0063,Water Bottle,Accessories,West,Mumbai,1,14.16,5,13.45,UPI
+ORD00228,20-05-2025,CUST0209,Headphones,Electronics,West,Surat,1,63.24,0,63.24,Card
+ORD00662,20-05-2025,CUST0082,Water Bottle,Accessories,West,Pune,1,13.49,5,12.82,UPI
+ORD00835,22-05-2025,CUST0142,Keyboard,Electronics,North,Chandigarh,2,31.14,0,62.28,UPI
+ORD00008,23-05-2025,CUST0177,Jeans,Clothing,West,Mumbai,1,43.93,10,39.54,Cash
+ORD00251,24-05-2025,CUST0145,Ball Pen Pack,Stationery,South,Kochi,5,2.94,0,14.7,UPI
+ORD00628,24-05-2025,CUST0090,Wrist Watch,Accessories,North,Delhi,4,75.23,10,270.83,UPI
+ORD00063,25-05-2025,CUST0158,Water Bottle,Accessories,West,Pune,1,14.01,10,12.61,Cash
+ORD00129,25-05-2025,CUST0065,Water Bottle,Accessories,West,Mumbai,1,14.05,5,13.35,UPI
+ORD00657,25-05-2025,CUST0046,Wireless Mouse,Electronics,South,Bengaluru,1,19.92,5,18.92,UPI
+ORD00125,26-05-2025,CUST0095,Wireless Mouse,Electronics,West,Ahmedabad,4,17.09,20,54.69,Card
+ORD00765,26-05-2025,CUST0163,Hoodie,Clothing,South,Hyderabad,6,36.42,10,196.67,Net Banking
+ORD00179,27-05-2025,CUST0027,Backpack,Accessories,South,Kochi,5,29.92,0,149.6,UPI
+ORD00106,28-05-2025,CUST0001,Backpack,Accessories,South,Bengaluru,2,27.53,0,55.06,UPI
+ORD00595,29-05-2025,CUST0100,Headphones,Electronics,North,Jaipur,3,56.93,15,145.17,Card
+ORD00678,30-05-2025,CUST0018,Coffee Mug,Home & Kitchen,South,Hyderabad,1,9.92,0,9.92,UPI
+ORD00810,30-05-2025,CUST0165,Wireless Mouse,Electronics,West,Mumbai,4,17.78,15,60.45,Cash
+ORD00429,31-05-2025,CUST0149,USB-C Hub,Electronics,South,Hyderabad,8,42.11,15,286.35,UPI
+ORD00932,31-05-2025,CUST0012,Hoodie,Clothing,South,Chennai,2,37.63,5,71.5,UPI
+ORD00196,03-06-2025,CUST0025,Casual Shoes,Footwear,North,Delhi,1,51.31,0,51.31,Net Banking
+ORD00682,03-06-2025,CUST0002,Cotton T-Shirt,Clothing,North,Chandigarh,4,15.35,0,61.4,UPI
+ORD00249,04-06-2025,CUST0058,Notebook,Stationery,East,Guwahati,3,3.66,0,10.98,UPI
+ORD00659,05-06-2025,CUST0076,Running Shoes,Footwear,East,Bhubaneswar,1,73.15,15,62.18,Card
+ORD00737,05-06-2025,CUST0148,Table Lamp,Home & Kitchen,North,Chandigarh,1,24.86,0,24.86,UPI
+ORD00206,06-06-2025,CUST0060,Jeans,Clothing,East,Kolkata,3,44.93,20,107.83,UPI
+ORD00283,06-06-2025,CUST0054,Desk Organizer,Stationery,West,Surat,2,12.85,10,23.13,Cash
+ORD00734,06-06-2025,CUST0014,Table Lamp,Home & Kitchen,West,Pune,2,28.62,5,54.38,UPI
+ORD00413,08-06-2025,CUST0032,Ball Pen Pack,Stationery,North,Chandigarh,1,3,0,3,UPI
+ORD00421,08-06-2025,CUST0105,Jeans,Clothing,East,Patna,5,39.77,0,198.85,UPI
+ORD00266,09-06-2025,CUST0146,Jeans,Clothing,East,Patna,2,40.32,0,80.64,Net Banking
+ORD00278,09-06-2025,CUST0207,Running Shoes,Footwear,West,Surat,2,67.06,0,134.12,Net Banking
+ORD00841,09-06-2025,CUST0011,Headphones,Electronics,West,Mumbai,4,63.34,5,240.69,UPI
+ORD00507,10-06-2025,CUST0250,Backpack,Accessories,East,Guwahati,2,27.87,5,52.95,UPI
+ORD00803,11-06-2025,CUST0018,Running Shoes,Footwear,South,Kochi,2,71.65,5,136.13,UPI
+ORD00003,12-06-2025,CUST0158,Water Bottle,Accessories,North,Jaipur,3,13.02,15,33.2,Cash
+ORD00239,12-06-2025,CUST0155,Keyboard,Electronics,East,Kolkata,1,33.88,0,33.88,Cash
+ORD00708,12-06-2025,CUST0057,Coffee Mug,Home & Kitchen,South,Hyderabad,4,9.1,20,29.12,UPI
+ORD00506,13-06-2025,CUST0223,Storage Box,Home & Kitchen,South,Chennai,3,15.12,0,45.36,Card
+ORD00024,14-06-2025,CUST0208,Yoga Mat,Sports,East,Bhubaneswar,1,22.19,0,22.19,Cash
+ORD00119,15-06-2025,CUST0139,Bluetooth Speaker,Electronics,North,Delhi,5,37.46,5,177.94,UPI
+ORD00360,16-06-2025,CUST0138,Cotton T-Shirt,Clothing,West,Ahmedabad,5,14.15,0,70.75,UPI
+ORD00230,17-06-2025,CUST0108,Backpack,Accessories,South,Bengaluru,2,30.08,0,60.16,UPI
+ORD00958,17-06-2025,CUST0115,Casual Shoes,Footwear,North,Jaipur,3,58.14,0,174.42,Card
+ORD00677,18-06-2025,CUST0013,Storage Box,Home & Kitchen,North,Delhi,6,16.63,10,89.8,UPI
+ORD00710,18-06-2025,CUST0008,Headphones,Electronics,West,Pune,1,57.78,0,57.78,Card
+ORD00341,19-06-2025,CUST0191,Keyboard,Electronics,East,Bhubaneswar,1,29.48,0,29.48,Net Banking
+ORD00346,19-06-2025,CUST0031,Desk Organizer,Stationery,West,Ahmedabad,3,11.17,15,28.48,UPI
+ORD00770,19-06-2025,CUST0114,Notebook,Stationery,West,Mumbai,4,3.27,0,13.08,Net Banking
+ORD00221,21-06-2025,CUST0099,Notebook,Stationery,South,Chennai,2,3.32,5,6.31,UPI
+ORD00853,21-06-2025,CUST0200,Headphones,Electronics,South,Hyderabad,4,56.98,10,205.13,UPI
+ORD00081,23-06-2025,CUST0168,Notebook,Stationery,West,Mumbai,5,3.58,10,16.11,Cash
+ORD00477,23-06-2025,CUST0221,Keyboard,Electronics,West,Pune,2,31.24,5,59.36,UPI
+ORD00709,23-06-2025,CUST0040,Wrist Watch,Accessories,East,Patna,2,77.58,0,155.16,Card
+ORD00671,24-06-2025,CUST0168,Cotton T-Shirt,Clothing,North,Jaipur,4,15.85,0,63.4,UPI
+ORD00876,24-06-2025,CUST0072,Wrist Watch,Accessories,West,Surat,1,75.42,0,75.42,Card
+ORD00407,25-06-2025,CUST0017,Hoodie,Clothing,North,Chandigarh,1,35.49,0,35.49,Cash
+ORD00895,25-06-2025,CUST0177,Cotton T-Shirt,Clothing,North,Jaipur,5,14.13,0,70.65,UPI
+ORD00037,26-06-2025,CUST0027,Wrist Watch,Accessories,North,Lucknow,1,77.95,10,70.16,UPI
+ORD00522,26-06-2025,CUST0078,Notebook,Stationery,North,Lucknow,5,3.39,0,16.95,UPI
+ORD00536,28-06-2025,CUST0022,Headphones,Electronics,South,Kochi,5,57.2,0,286,Card
+ORD00905,28-06-2025,CUST0118,Keyboard,Electronics,North,Jaipur,2,34.34,5,65.25,Cash
+ORD00837,29-06-2025,CUST0129,Yoga Mat,Sports,West,Pune,1,23.13,5,21.97,Card
+ORD00133,30-06-2025,CUST0184,Keyboard,Electronics,West,Pune,1,33.8,5,32.11,UPI
+ORD00434,01-07-2025,CUST0155,Desk Organizer,Stationery,West,Pune,1,12.93,10,11.64,UPI
+ORD00593,02-07-2025,CUST0104,Backpack,Accessories,North,Delhi,1,28.85,5,27.41,UPI
+ORD00605,02-07-2025,CUST0194,Backpack,Accessories,North,Jaipur,8,25.91,10,186.55,UPI
+ORD00187,03-07-2025,CUST0168,Wrist Watch,Accessories,South,Bengaluru,5,80.13,5,380.62,UPI
+ORD00311,03-07-2025,CUST0142,Water Bottle,Accessories,North,Chandigarh,2,13.22,0,26.44,UPI
+ORD00312,03-07-2025,CUST0210,Yoga Mat,Sports,South,Hyderabad,8,23,20,147.2,UPI
+ORD00157,04-07-2025,CUST0205,Ball Pen Pack,Stationery,West,Pune,3,2.76,0,8.28,Cash
+ORD00108,05-07-2025,CUST0171,Wrist Watch,Accessories,East,Guwahati,2,71.91,5,136.63,UPI
+ORD00874,06-07-2025,CUST0097,Water Bottle,Accessories,North,Jaipur,8,13.8,10,99.36,UPI
+ORD00928,06-07-2025,CUST0212,Desk Organizer,Stationery,East,Bhubaneswar,3,12.67,0,38.01,UPI
+ORD00806,07-07-2025,CUST0098,Wrist Watch,Accessories,South,Bengaluru,4,69.58,5,264.4,Cash
+ORD00563,08-07-2025,CUST0024,Keyboard,Electronics,North,Lucknow,2,32.76,5,62.24,UPI
+ORD00877,08-07-2025,CUST0048,Notebook,Stationery,South,Hyderabad,2,3.36,20,5.38,UPI
+ORD00579,09-07-2025,CUST0168,Ball Pen Pack,Stationery,West,Surat,2,2.9,20,4.64,Card
+ORD00227,11-07-2025,CUST0140,Cotton T-Shirt,Clothing,North,Lucknow,3,16.05,0,48.15,UPI
+ORD00485,11-07-2025,CUST0008,USB-C Hub,Electronics,North,Chandigarh,1,46.43,20,37.14,Cash
+ORD00944,13-07-2025,CUST0217,Yoga Mat,Sports,West,Pune,1,22.82,0,22.82,UPI
+ORD00352,15-07-2025,CUST0023,USB-C Hub,Electronics,West,Mumbai,3,47.69,10,128.76,Card
+ORD00567,15-07-2025,CUST0040,Yoga Mat,Sports,South,Hyderabad,2,20.56,5,39.06,UPI
+ORD00704,16-07-2025,CUST0055,Cotton T-Shirt,Clothing,West,Ahmedabad,5,14.94,0,74.7,Card
+ORD00723,16-07-2025,CUST0014,Wrist Watch,Accessories,South,Hyderabad,3,75.6,5,215.46,UPI
+ORD00309,17-07-2025,CUST0067,Hoodie,Clothing,West,Mumbai,2,32.44,5,61.64,UPI
+ORD00551,18-07-2025,CUST0055,Wrist Watch,Accessories,North,Jaipur,2,73.69,5,140.01,Cash
+ORD00695,18-07-2025,CUST0194,Coffee Mug,Home & Kitchen,West,Ahmedabad,2,10.09,0,20.18,Card
+ORD00304,19-07-2025,CUST0085,Desk Organizer,Stationery,West,Ahmedabad,1,11.77,0,11.77,UPI
+ORD00600,19-07-2025,CUST0044,Casual Shoes,Footwear,South,Hyderabad,3,50.7,15,129.29,UPI
+ORD00790,21-07-2025,CUST0239,Keyboard,Electronics,South,Bengaluru,6,31.01,0,186.06,Cash
+ORD00245,22-07-2025,CUST0221,Keyboard,Electronics,East,Bhubaneswar,4,31.4,20,100.48,UPI
+ORD00194,23-07-2025,CUST0131,Keyboard,Electronics,South,Kochi,2,33.92,0,67.84,UPI
+ORD00286,23-07-2025,CUST0211,USB-C Hub,Electronics,South,Chennai,2,47.49,5,90.23,UPI
+ORD00705,24-07-2025,CUST0063,Desk Organizer,Stationery,South,Chennai,4,12.25,10,44.1,Card
+ORD00642,25-07-2025,CUST0250,Hoodie,Clothing,West,Surat,3,35.14,15,89.61,UPI
+ORD00701,25-07-2025,CUST0144,Storage Box,Home & Kitchen,North,Lucknow,1,16.97,10,15.27,Cash
+ORD00172,26-07-2025,CUST0208,Casual Shoes,Footwear,South,Chennai,4,54.57,5,207.37,Card
+ORD00236,26-07-2025,CUST0067,Headphones,Electronics,North,Chandigarh,4,62.85,10,226.26,UPI
+ORD00612,26-07-2025,CUST0154,Running Shoes,Footwear,East,Kolkata,4,62.64,0,250.56,UPI
+ORD00793,27-07-2025,CUST0114,Coffee Mug,Home & Kitchen,North,Delhi,8,9.68,10,69.7,UPI
+ORD00218,28-07-2025,CUST0178,Desk Organizer,Stationery,West,Surat,3,12.74,10,34.4,UPI
+ORD00912,28-07-2025,CUST0165,Notebook,Stationery,East,Bhubaneswar,2,3.62,15,6.15,Cash
+ORD00365,29-07-2025,CUST0238,Casual Shoes,Footwear,West,Ahmedabad,3,53.99,10,145.77,UPI
+ORD00696,29-07-2025,CUST0109,Coffee Mug,Home & Kitchen,West,Mumbai,1,9.41,10,8.47,UPI
+ORD00565,30-07-2025,CUST0179,Running Shoes,Footwear,East,Guwahati,2,72.99,20,116.78,UPI
+ORD00597,30-07-2025,CUST0247,Notebook,Stationery,East,Patna,4,3.53,5,13.41,Card
+ORD00759,30-07-2025,CUST0063,Coffee Mug,Home & Kitchen,East,Guwahati,1,9.17,5,8.71,UPI
+ORD00799,30-07-2025,CUST0198,Keyboard,Electronics,North,Chandigarh,2,32.58,5,61.9,Card
+ORD00673,01-08-2025,CUST0087,Jeans,Clothing,West,Surat,1,41.52,0,41.52,Cash
+ORD00391,02-08-2025,CUST0116,Cotton T-Shirt,Clothing,West,Pune,3,14.6,0,43.8,UPI
+ORD00691,02-08-2025,CUST0207,Keyboard,Electronics,North,Chandigarh,3,33.23,0,99.69,UPI
+ORD00058,04-08-2025,CUST0250,Wireless Mouse,Electronics,North,Jaipur,6,19.33,0,115.98,Cash
+ORD00067,04-08-2025,CUST0236,Wrist Watch,Accessories,East,Bhubaneswar,3,77.4,10,208.98,UPI
+ORD00199,04-08-2025,CUST0210,Wrist Watch,Accessories,South,Kochi,6,69.54,15,354.65,UPI
+ORD00635,04-08-2025,CUST0228,Ball Pen Pack,Stationery,West,Pune,1,2.72,15,2.31,UPI
+ORD00693,04-08-2025,CUST0194,Wireless Mouse,Electronics,North,Chandigarh,1,18.96,0,18.96,UPI
+ORD00724,04-08-2025,CUST0156,Casual Shoes,Footwear,West,Ahmedabad,1,57.65,5,54.77,UPI
+ORD00847,04-08-2025,CUST0205,Jeans,Clothing,South,Hyderabad,3,39.78,10,107.41,Cash
+ORD00268,05-08-2025,CUST0227,Headphones,Electronics,South,Kochi,2,63.58,20,101.73,Cash
+ORD00805,05-08-2025,CUST0018,Storage Box,Home & Kitchen,West,Surat,2,15.18,5,28.84,UPI
+ORD00132,06-08-2025,CUST0155,Casual Shoes,Footwear,West,Pune,3,50.52,15,128.83,Card
+ORD00587,07-08-2025,CUST0182,Water Bottle,Accessories,North,Delhi,6,13.09,10,70.69,Net Banking
+ORD00475,11-08-2025,CUST0201,Hoodie,Clothing,West,Surat,1,34.63,10,31.17,Card
+ORD00007,12-08-2025,CUST0073,Keyboard,Electronics,South,Kochi,5,33.56,0,167.8,Card
+ORD00544,12-08-2025,CUST0167,Keyboard,Electronics,West,Mumbai,1,29.54,0,29.54,Card
+ORD00222,13-08-2025,CUST0076,Bluetooth Speaker,Electronics,South,Hyderabad,2,36.7,5,69.73,UPI
+ORD00306,13-08-2025,CUST0224,Casual Shoes,Footwear,North,Jaipur,4,56.29,15,191.39,UPI
+ORD00027,14-08-2025,CUST0024,Water Bottle,Accessories,North,Lucknow,4,14.36,0,57.44,Cash
+ORD00114,15-08-2025,CUST0005,Storage Box,Home & Kitchen,North,Jaipur,1,14.8,0,14.8,UPI
+ORD00987,15-08-2025,CUST0203,Jeans,Clothing,South,Kochi,2,44.13,10,79.43,Net Banking
+ORD00163,16-08-2025,CUST0169,Ball Pen Pack,Stationery,East,Bhubaneswar,2,2.77,0,5.54,UPI
+ORD00914,16-08-2025,CUST0199,Yoga Mat,Sports,South,Chennai,1,22.36,10,20.12,UPI
+ORD00140,18-08-2025,CUST0133,Wireless Mouse,Electronics,East,Patna,3,18.4,0,55.2,UPI
+ORD00183,18-08-2025,CUST0148,Table Lamp,Home & Kitchen,West,Surat,1,25.29,15,21.5,UPI
+ORD00269,18-08-2025,CUST0160,Wireless Mouse,Electronics,West,Pune,3,18.68,5,53.24,UPI
+ORD00526,18-08-2025,CUST0185,Desk Organizer,Stationery,East,Kolkata,3,11.57,0,34.71,UPI
+ORD00588,18-08-2025,CUST0192,Ball Pen Pack,Stationery,North,Jaipur,5,2.92,5,13.87,UPI
+ORD00645,18-08-2025,CUST0031,USB-C Hub,Electronics,South,Kochi,3,45.11,15,115.03,UPI
+ORD00719,18-08-2025,CUST0213,Backpack,Accessories,North,Lucknow,3,25.87,0,77.61,UPI
+ORD00101,19-08-2025,CUST0141,Notebook,Stationery,West,Surat,1,3.71,0,3.71,Cash
+ORD00660,19-08-2025,CUST0112,Jeans,Clothing,North,Chandigarh,2,39.55,5,75.14,Card
+ORD00819,19-08-2025,CUST0222,Yoga Mat,Sports,South,Hyderabad,6,21.29,0,127.74,Card
+ORD00553,20-08-2025,CUST0117,Coffee Mug,Home & Kitchen,East,Patna,3,9.13,10,24.65,UPI
+ORD00432,21-08-2025,CUST0119,Coffee Mug,Home & Kitchen,West,Pune,1,9.34,10,8.41,Card
+ORD00879,22-08-2025,CUST0181,Cotton T-Shirt,Clothing,South,Chennai,6,15.56,10,84.02,UPI
+ORD00971,22-08-2025,CUST0139,Hoodie,Clothing,North,Delhi,4,35.46,10,127.66,Cash
+ORD00256,24-08-2025,CUST0192,Table Lamp,Home & Kitchen,East,Guwahati,3,28.54,0,85.62,UPI
+ORD00190,25-08-2025,CUST0068,Casual Shoes,Footwear,South,Bengaluru,5,52.9,5,251.27,UPI
+ORD00774,25-08-2025,CUST0008,Table Lamp,Home & Kitchen,South,Chennai,1,27.98,5,26.58,Net Banking
+ORD00713,26-08-2025,CUST0026,Bluetooth Speaker,Electronics,West,Mumbai,3,37.06,15,94.5,UPI
+ORD00834,26-08-2025,CUST0219,Jeans,Clothing,West,Ahmedabad,3,42.33,0,126.99,Card
+ORD00155,27-08-2025,CUST0211,Jeans,Clothing,South,Chennai,1,44.77,15,38.05,Net Banking
+ORD00270,27-08-2025,CUST0213,Jeans,Clothing,South,Hyderabad,2,39.49,0,78.98,UPI
+ORD00604,27-08-2025,CUST0151,Cotton T-Shirt,Clothing,West,Pune,1,14.32,15,12.17,UPI
+ORD00990,27-08-2025,CUST0078,Coffee Mug,Home & Kitchen,North,Delhi,1,9.14,15,7.77,Net Banking
+ORD00246,29-08-2025,CUST0007,Headphones,Electronics,South,Kochi,3,60.5,15,154.28,UPI
+ORD00423,29-08-2025,CUST0229,Bluetooth Speaker,Electronics,North,Chandigarh,1,35.95,0,35.95,Cash
+ORD00493,29-08-2025,CUST0206,USB-C Hub,Electronics,East,Guwahati,3,46.85,0,140.55,Card
+ORD00539,29-08-2025,CUST0241,Headphones,Electronics,North,Jaipur,3,60.23,15,153.59,Card
+ORD00974,30-08-2025,CUST0159,Keyboard,Electronics,West,Ahmedabad,1,32.01,0,32.01,UPI
+ORD00128,31-08-2025,CUST0189,Wireless Mouse,Electronics,South,Chennai,8,17.74,0,141.92,Cash
+ORD00364,31-08-2025,CUST0243,Wrist Watch,Accessories,North,Delhi,1,75.33,0,75.33,UPI
+ORD00478,31-08-2025,CUST0126,Bluetooth Speaker,Electronics,North,Chandigarh,5,36.86,0,184.3,Card
+ORD00572,31-08-2025,CUST0213,Cotton T-Shirt,Clothing,North,Lucknow,1,15.52,0,15.52,UPI
+ORD00608,31-08-2025,CUST0212,Notebook,Stationery,South,Bengaluru,1,3.32,5,3.15,UPI
+ORD00302,01-09-2025,CUST0045,Water Bottle,Accessories,East,Guwahati,1,14.04,5,13.34,Card
+ORD00918,01-09-2025,CUST0021,USB-C Hub,Electronics,South,Chennai,3,46.22,10,124.79,UPI
+ORD00142,02-09-2025,CUST0199,Casual Shoes,Footwear,West,Pune,4,55.06,10,198.22,UPI
+ORD00760,04-09-2025,CUST0102,Table Lamp,Home & Kitchen,South,Bengaluru,2,25.01,15,42.52,UPI
+ORD00882,04-09-2025,CUST0099,Yoga Mat,Sports,North,Chandigarh,4,23.69,5,90.02,UPI
+ORD00089,05-09-2025,CUST0123,Storage Box,Home & Kitchen,South,Kochi,1,14.82,10,13.34,Net Banking
+ORD00481,05-09-2025,CUST0083,Bluetooth Speaker,Electronics,West,Pune,3,39.6,0,118.8,Card
+ORD00968,06-09-2025,CUST0130,Wireless Mouse,Electronics,North,Delhi,3,18.4,20,44.16,UPI
+ORD00299,07-09-2025,CUST0214,Backpack,Accessories,North,Delhi,4,27.85,0,111.4,Card
+ORD00542,07-09-2025,CUST0006,Casual Shoes,Footwear,West,Surat,4,51.59,0,206.36,UPI
+ORD00902,07-09-2025,CUST0239,Keyboard,Electronics,East,Kolkata,4,30.24,15,102.82,UPI
+ORD00943,07-09-2025,CUST0099,Hoodie,Clothing,East,Kolkata,1,33.7,0,33.7,UPI
+ORD00784,08-09-2025,CUST0221,Desk Organizer,Stationery,West,Ahmedabad,2,12.74,15,21.66,UPI
+ORD00794,08-09-2025,CUST0076,Ball Pen Pack,Stationery,West,Ahmedabad,1,2.87,15,2.44,UPI
+ORD00832,08-09-2025,CUST0181,Ball Pen Pack,Stationery,West,Mumbai,2,2.89,15,4.91,UPI
+ORD00244,09-09-2025,CUST0024,Desk Organizer,Stationery,East,Kolkata,3,11.95,20,28.68,UPI
+ORD00276,09-09-2025,CUST0162,USB-C Hub,Electronics,West,Pune,4,41.53,5,157.81,Card
+ORD00779,09-09-2025,CUST0144,Backpack,Accessories,South,Bengaluru,3,27.76,0,83.28,Cash
+ORD00775,10-09-2025,CUST0002,Wireless Mouse,Electronics,West,Surat,2,18.47,10,33.25,Net Banking
+ORD00318,11-09-2025,CUST0225,Ball Pen Pack,Stationery,West,Pune,2,2.76,0,5.52,UPI
+ORD00650,11-09-2025,CUST0182,USB-C Hub,Electronics,North,Delhi,2,48.46,0,96.92,UPI
+ORD00643,13-09-2025,CUST0193,Wireless Mouse,Electronics,West,Surat,2,18.48,15,31.42,UPI
+ORD00869,13-09-2025,CUST0009,Table Lamp,Home & Kitchen,South,Bengaluru,1,28.54,0,28.54,Card
+ORD00072,15-09-2025,CUST0231,Wrist Watch,Accessories,South,Bengaluru,3,77.84,15,198.49,Card
+ORD00113,16-09-2025,CUST0151,Keyboard,Electronics,East,Kolkata,5,31.07,10,139.81,UPI
+ORD00706,17-09-2025,CUST0215,Hoodie,Clothing,West,Mumbai,4,35.74,0,142.96,UPI
+ORD00054,18-09-2025,CUST0235,Hoodie,Clothing,West,Surat,2,33.08,0,66.16,UPI
+ORD00340,18-09-2025,CUST0034,Running Shoes,Footwear,West,Pune,1,72.05,5,68.45,Card
+ORD00082,19-09-2025,CUST0121,Cotton T-Shirt,Clothing,West,Mumbai,3,14.61,15,37.26,Cash
+ORD00169,20-09-2025,CUST0030,Ball Pen Pack,Stationery,North,Lucknow,1,2.67,10,2.4,UPI
+ORD00792,21-09-2025,CUST0150,Water Bottle,Accessories,South,Bengaluru,1,15.03,5,14.28,Card
+ORD00570,23-09-2025,CUST0248,Wireless Mouse,Electronics,West,Surat,1,17.67,5,16.79,Net Banking
+ORD00746,25-09-2025,CUST0026,Headphones,Electronics,North,Jaipur,1,57.04,0,57.04,Card
+ORD00807,26-09-2025,CUST0021,Keyboard,Electronics,South,Kochi,3,30.61,5,87.24,UPI
+ORD00046,28-09-2025,CUST0230,Backpack,Accessories,West,Pune,3,27.09,20,65.02,Card
+ORD00633,28-09-2025,CUST0008,Notebook,Stationery,North,Jaipur,1,3.3,0,3.3,UPI
+ORD00961,28-09-2025,CUST0098,Wireless Mouse,Electronics,North,Delhi,2,17.4,5,33.06,UPI
+ORD00408,29-09-2025,CUST0190,Storage Box,Home & Kitchen,North,Chandigarh,2,16.81,0,33.62,Net Banking
+ORD00636,30-09-2025,CUST0211,Table Lamp,Home & Kitchen,North,Delhi,2,27.24,0,54.48,Net Banking
+ORD00606,02-10-2025,CUST0196,Water Bottle,Accessories,West,Pune,5,14.08,10,63.36,Cash
+ORD00741,02-10-2025,CUST0217,Coffee Mug,Home & Kitchen,South,Bengaluru,1,9.76,0,9.76,UPI
+ORD00771,04-10-2025,CUST0103,Backpack,Accessories,North,Chandigarh,8,27.84,5,211.58,UPI
+ORD00322,05-10-2025,CUST0095,Ball Pen Pack,Stationery,South,Bengaluru,2,2.82,10,5.08,Card
+ORD00159,06-10-2025,CUST0106,USB-C Hub,Electronics,West,Surat,10,42.79,0,427.9,Card
+ORD00298,07-10-2025,CUST0169,Backpack,Accessories,West,Pune,1,28.81,0,28.81,UPI
+ORD00171,08-10-2025,CUST0049,Casual Shoes,Footwear,North,Jaipur,5,58.11,15,246.97,UPI
+ORD00188,08-10-2025,CUST0010,Jeans,Clothing,East,Patna,6,42.53,0,255.18,Card
+ORD00126,09-10-2025,CUST0103,Storage Box,Home & Kitchen,East,Bhubaneswar,2,16.28,5,30.93,Card
+ORD00168,09-10-2025,CUST0127,Backpack,Accessories,West,Surat,4,26.91,10,96.88,Cash
+ORD00849,09-10-2025,CUST0149,Coffee Mug,Home & Kitchen,West,Pune,3,10.01,10,27.03,UPI
+ORD00560,10-10-2025,CUST0166,Coffee Mug,Home & Kitchen,North,Jaipur,2,9.53,5,18.11,UPI
+ORD00919,10-10-2025,CUST0111,Headphones,Electronics,West,Pune,2,55.57,0,111.14,UPI
+ORD00095,11-10-2025,CUST0022,Backpack,Accessories,North,Chandigarh,2,29.73,0,59.46,UPI
+ORD00381,11-10-2025,CUST0202,Table Lamp,Home & Kitchen,East,Patna,2,25.9,5,49.21,Cash
+ORD00984,12-10-2025,CUST0107,Water Bottle,Accessories,South,Kochi,4,14.98,20,47.94,UPI
+ORD00181,14-10-2025,CUST0202,Headphones,Electronics,West,Ahmedabad,2,63.24,5,120.16,UPI
+ORD00867,14-10-2025,CUST0057,Casual Shoes,Footwear,West,Ahmedabad,2,57.2,5,108.68,UPI
+ORD00068,16-10-2025,CUST0070,Table Lamp,Home & Kitchen,North,Lucknow,2,25.36,0,50.72,UPI
+ORD00134,17-10-2025,CUST0236,Jeans,Clothing,North,Chandigarh,4,43.83,0,175.32,UPI
+ORD00476,18-10-2025,CUST0237,Casual Shoes,Footwear,East,Kolkata,5,54.06,0,270.3,UPI
+ORD00583,18-10-2025,CUST0113,Jeans,Clothing,West,Ahmedabad,3,42.5,0,127.5,UPI
+ORD00011,19-10-2025,CUST0071,Notebook,Stationery,West,Ahmedabad,5,3.35,0,16.75,UPI
+ORD00149,19-10-2025,CUST0167,Table Lamp,Home & Kitchen,North,Jaipur,2,25.38,0,50.76,Card
+ORD00497,20-10-2025,CUST0228,Water Bottle,Accessories,North,Jaipur,3,13.85,15,35.32,Net Banking
+ORD00690,21-10-2025,CUST0197,Yoga Mat,Sports,South,Kochi,2,20.87,0,41.74,Net Banking
+ORD00728,22-10-2025,CUST0249,Jeans,Clothing,West,Surat,4,40.95,0,163.8,Card
+ORD00946,22-10-2025,CUST0203,Ball Pen Pack,Stationery,West,Pune,5,2.69,0,13.45,UPI
+ORD00410,24-10-2025,CUST0233,Backpack,Accessories,West,Mumbai,1,27.6,5,26.22,UPI
+ORD00281,25-10-2025,CUST0019,Water Bottle,Accessories,South,Hyderabad,3,13.22,10,35.69,Card
+ORD00053,26-10-2025,CUST0225,Cotton T-Shirt,Clothing,South,Hyderabad,4,15.41,0,61.64,Cash
+ORD00339,26-10-2025,CUST0082,Jeans,Clothing,West,Mumbai,2,42.14,5,80.07,UPI
+ORD00555,26-10-2025,CUST0116,Jeans,Clothing,West,Ahmedabad,4,44.79,10,161.24,Net Banking
+ORD00979,26-10-2025,CUST0093,Keyboard,Electronics,West,Ahmedabad,1,34.32,20,27.46,Card
+ORD00415,27-10-2025,CUST0250,Coffee Mug,Home & Kitchen,South,Chennai,2,10.16,0,20.32,UPI
+ORD00638,28-10-2025,CUST0044,Cotton T-Shirt,Clothing,South,Hyderabad,2,14.59,20,23.34,UPI
+ORD00880,29-10-2025,CUST0001,Jeans,Clothing,West,Mumbai,1,41.67,0,41.67,Net Banking
+ORD00483,30-10-2025,CUST0239,Cotton T-Shirt,Clothing,North,Jaipur,1,16,5,15.2,UPI
+ORD00571,30-10-2025,CUST0004,Wrist Watch,Accessories,East,Kolkata,1,72.88,0,72.88,UPI
+ORD00448,01-11-2025,CUST0181,USB-C Hub,Electronics,East,Bhubaneswar,6,42.11,0,252.66,Cash
+ORD00752,01-11-2025,CUST0039,Jeans,Clothing,North,Jaipur,1,43.01,5,40.86,Cash
+ORD00777,01-11-2025,CUST0052,Ball Pen Pack,Stationery,South,Chennai,4,2.62,15,8.91,Net Banking
+ORD00546,02-11-2025,CUST0193,Yoga Mat,Sports,North,Chandigarh,2,22.65,15,38.5,Card
+ORD00906,02-11-2025,CUST0219,Notebook,Stationery,North,Chandigarh,2,3.3,10,5.94,Net Banking
+ORD00947,02-11-2025,CUST0146,Wireless Mouse,Electronics,West,Pune,1,19.71,10,17.74,UPI
+ORD00802,03-11-2025,CUST0072,Coffee Mug,Home & Kitchen,North,Lucknow,4,8.81,10,31.72,Card
+ORD00894,03-11-2025,CUST0163,Water Bottle,Accessories,West,Ahmedabad,2,14.92,15,25.36,UPI
+ORD00198,04-11-2025,CUST0240,USB-C Hub,Electronics,North,Jaipur,1,45.25,20,36.2,UPI
+ORD00646,04-11-2025,CUST0022,Storage Box,Home & Kitchen,West,Pune,2,16.67,0,33.34,UPI
+ORD00184,05-11-2025,CUST0098,Backpack,Accessories,North,Chandigarh,3,29.91,15,76.27,UPI
+ORD00409,05-11-2025,CUST0132,Yoga Mat,Sports,South,Hyderabad,4,21.85,0,87.4,UPI
+ORD00625,05-11-2025,CUST0042,Cotton T-Shirt,Clothing,West,Surat,2,14.09,5,26.77,Card
+ORD00940,06-11-2025,CUST0243,Desk Organizer,Stationery,South,Chennai,3,11.89,10,32.1,Net Banking
+ORD00026,07-11-2025,CUST0223,Notebook,Stationery,West,Ahmedabad,10,3.72,10,33.48,Cash
+ORD00330,08-11-2025,CUST0150,Running Shoes,Footwear,North,Jaipur,2,68.24,5,129.66,Cash
+ORD00143,09-11-2025,CUST0071,Wrist Watch,Accessories,East,Bhubaneswar,3,69.03,20,165.67,UPI
+ORD00209,09-11-2025,CUST0136,Backpack,Accessories,West,Surat,8,27.45,10,197.64,UPI
+ORD00515,09-11-2025,CUST0056,Headphones,Electronics,East,Guwahati,2,55.51,5,105.47,Net Banking
+ORD00594,09-11-2025,CUST0227,Ball Pen Pack,Stationery,North,Jaipur,2,2.84,0,5.68,UPI
+ORD00762,09-11-2025,CUST0062,Hoodie,Clothing,East,Bhubaneswar,2,36.49,10,65.68,UPI
+ORD00001,10-11-2025,CUST0244,Table Lamp,Home & Kitchen,South,Hyderabad,5,27.85,0,139.25,Cash
+ORD00022,10-11-2025,CUST0036,Jeans,Clothing,North,Chandigarh,1,44.19,15,37.56,Card
+ORD00102,10-11-2025,CUST0204,Storage Box,Home & Kitchen,South,Chennai,2,17.27,10,31.09,Net Banking
+ORD00498,12-11-2025,CUST0175,Notebook,Stationery,North,Chandigarh,4,3.69,5,14.02,Cash
+ORD00535,12-11-2025,CUST0128,Hoodie,Clothing,South,Kochi,1,33.26,15,28.27,UPI
+ORD00578,12-11-2025,CUST0121,Running Shoes,Footwear,South,Kochi,4,64.03,15,217.7,UPI
+ORD00154,13-11-2025,CUST0137,Desk Organizer,Stationery,South,Kochi,6,12.68,0,76.08,Card
+ORD00273,14-11-2025,CUST0224,Headphones,Electronics,South,Hyderabad,2,54.96,10,98.93,UPI
+ORD00396,14-11-2025,CUST0041,Wrist Watch,Accessories,East,Bhubaneswar,3,79.09,20,189.82,Cash
+ORD00014,15-11-2025,CUST0091,Water Bottle,Accessories,South,Hyderabad,2,13.56,10,24.41,UPI
+ORD00205,15-11-2025,CUST0040,Cotton T-Shirt,Clothing,South,Chennai,6,15.27,0,91.62,UPI
+ORD00259,16-11-2025,CUST0111,Hoodie,Clothing,West,Mumbai,2,32.69,0,65.38,Cash
+ORD00016,17-11-2025,CUST0114,Hoodie,Clothing,South,Bengaluru,2,32.74,15,55.66,UPI
+ORD00602,17-11-2025,CUST0113,Wrist Watch,Accessories,West,Surat,1,77.39,0,77.39,UPI
+ORD00907,19-11-2025,CUST0182,Ball Pen Pack,Stationery,East,Bhubaneswar,2,2.86,20,4.58,Card
+ORD00294,20-11-2025,CUST0245,Keyboard,Electronics,West,Surat,5,31.1,5,147.72,UPI
+ORD00380,20-11-2025,CUST0027,Keyboard,Electronics,South,Hyderabad,6,31.46,5,179.32,UPI
+ORD00938,20-11-2025,CUST0110,USB-C Hub,Electronics,West,Pune,2,42.25,20,67.6,Card
+ORD00447,21-11-2025,CUST0033,Hoodie,Clothing,West,Mumbai,1,33.28,5,31.62,Card
+ORD00204,22-11-2025,CUST0023,Water Bottle,Accessories,North,Delhi,2,13.69,0,27.38,UPI
+ORD00290,22-11-2025,CUST0133,Ball Pen Pack,Stationery,West,Ahmedabad,2,2.94,0,5.88,Card
+ORD00851,22-11-2025,CUST0161,Headphones,Electronics,North,Delhi,2,54.71,5,103.95,Card
+ORD00858,22-11-2025,CUST0016,Wrist Watch,Accessories,South,Hyderabad,1,75.83,0,75.83,Card
+ORD00411,23-11-2025,CUST0055,Running Shoes,Footwear,South,Kochi,1,65.28,0,65.28,UPI
+ORD00955,23-11-2025,CUST0207,USB-C Hub,Electronics,West,Surat,3,47.79,5,136.2,UPI
+ORD00324,24-11-2025,CUST0188,Jeans,Clothing,East,Patna,1,42.42,0,42.42,Card
+ORD00750,25-11-2025,CUST0026,Yoga Mat,Sports,West,Pune,3,22.03,0,66.09,Cash
+ORD00145,26-11-2025,CUST0238,Cotton T-Shirt,Clothing,South,Hyderabad,3,15.24,5,43.43,UPI
+ORD00436,26-11-2025,CUST0222,Bluetooth Speaker,Electronics,East,Kolkata,3,41.61,0,124.83,UPI
+ORD00687,27-11-2025,CUST0149,Ball Pen Pack,Stationery,West,Pune,5,2.9,0,14.5,UPI
+ORD00665,28-11-2025,CUST0032,Jeans,Clothing,West,Pune,5,44.03,0,220.15,UPI
+ORD00609,29-11-2025,CUST0222,Coffee Mug,Home & Kitchen,West,Pune,8,9.16,20,58.62,UPI
+ORD00127,30-11-2025,CUST0033,Wrist Watch,Accessories,East,Guwahati,1,73.53,0,73.53,UPI
+ORD00255,30-11-2025,CUST0039,Bluetooth Speaker,Electronics,North,Jaipur,1,40.85,0,40.85,UPI
+ORD00630,01-12-2025,CUST0219,Hoodie,Clothing,West,Mumbai,3,37.35,0,112.05,UPI
+ORD00123,02-12-2025,CUST0130,Ball Pen Pack,Stationery,West,Mumbai,4,2.97,0,11.88,Cash
+ORD00176,02-12-2025,CUST0054,Keyboard,Electronics,East,Bhubaneswar,2,34.23,0,68.46,Card
+ORD00627,03-12-2025,CUST0039,Headphones,Electronics,West,Pune,5,62.92,0,314.6,Card
+ORD00282,04-12-2025,CUST0184,Wrist Watch,Accessories,East,Kolkata,2,72.75,20,116.4,UPI
+ORD00465,04-12-2025,CUST0123,Ball Pen Pack,Stationery,East,Guwahati,8,2.82,0,22.56,UPI
+ORD00929,04-12-2025,CUST0082,Notebook,Stationery,North,Delhi,2,3.55,15,6.03,Card
+ORD00664,05-12-2025,CUST0230,Wireless Mouse,Electronics,West,Pune,1,17.83,20,14.26,UPI
+ORD00548,06-12-2025,CUST0073,Storage Box,Home & Kitchen,South,Chennai,3,15.78,5,44.97,UPI
+ORD00467,07-12-2025,CUST0191,Wireless Mouse,Electronics,West,Ahmedabad,2,17.7,0,35.4,Net Banking
+ORD00219,08-12-2025,CUST0032,Hoodie,Clothing,North,Jaipur,1,33.73,0,33.73,Card
+ORD00611,08-12-2025,CUST0011,Water Bottle,Accessories,East,Guwahati,4,14.81,0,59.24,UPI
+ORD00472,09-12-2025,CUST0064,Running Shoes,Footwear,North,Jaipur,1,72.81,0,72.81,Net Banking
+ORD00350,10-12-2025,CUST0146,Ball Pen Pack,Stationery,North,Lucknow,3,2.6,0,7.8,Card
+ORD00317,11-12-2025,CUST0233,Notebook,Stationery,East,Patna,6,3.27,0,19.62,Net Banking
+ORD00505,12-12-2025,CUST0042,Yoga Mat,Sports,South,Bengaluru,1,20.3,5,19.29,Card
+ORD00212,14-12-2025,CUST0149,Keyboard,Electronics,East,Patna,2,31.6,0,63.2,UPI
+ORD00527,14-12-2025,CUST0239,Cotton T-Shirt,Clothing,North,Jaipur,1,14.03,0,14.03,Card
+ORD00726,15-12-2025,CUST0044,Desk Organizer,Stationery,West,Ahmedabad,1,11.71,10,10.54,Card
+ORD00891,16-12-2025,CUST0019,Yoga Mat,Sports,East,Kolkata,5,21.03,0,105.15,UPI
+ORD00021,17-12-2025,CUST0067,Table Lamp,Home & Kitchen,North,Lucknow,6,27.31,5,155.67,UPI
+ORD00052,18-12-2025,CUST0030,Wrist Watch,Accessories,South,Kochi,3,80.17,0,240.51,UPI
+ORD00261,18-12-2025,CUST0018,Casual Shoes,Footwear,East,Kolkata,3,54.88,10,148.18,Card
+ORD00374,18-12-2025,CUST0050,Wrist Watch,Accessories,South,Chennai,4,72.25,5,274.55,Cash
+ORD00401,18-12-2025,CUST0062,Wireless Mouse,Electronics,East,Bhubaneswar,1,18.78,0,18.78,UPI
+ORD00225,19-12-2025,CUST0210,Water Bottle,Accessories,North,Chandigarh,2,14.15,5,26.88,UPI
+ORD00480,20-12-2025,CUST0170,Headphones,Electronics,West,Pune,2,59.57,5,113.18,Card
+ORD00640,20-12-2025,CUST0208,Casual Shoes,Footwear,West,Pune,3,54.31,0,162.93,Net Banking
+ORD00191,21-12-2025,CUST0214,USB-C Hub,Electronics,South,Kochi,3,48.35,20,116.04,UPI
+ORD00332,21-12-2025,CUST0101,Jeans,Clothing,South,Bengaluru,6,38.86,0,233.16,UPI
+ORD00182,23-12-2025,CUST0100,Ball Pen Pack,Stationery,East,Guwahati,2,3.01,0,6.02,Card
+ORD00901,23-12-2025,CUST0023,Casual Shoes,Footwear,West,Ahmedabad,3,51.08,10,137.92,Card
+ORD00383,24-12-2025,CUST0086,Headphones,Electronics,North,Delhi,2,62,10,111.6,Cash
+ORD00689,24-12-2025,CUST0069,Cotton T-Shirt,Clothing,West,Mumbai,3,15.13,10,40.85,Card
+ORD00983,24-12-2025,CUST0028,Backpack,Accessories,West,Ahmedabad,1,27.23,10,24.51,UPI
+ORD00296,25-12-2025,CUST0215,Cotton T-Shirt,Clothing,East,Patna,8,14.42,5,109.59,UPI
+ORD00865,25-12-2025,CUST0057,Backpack,Accessories,West,Ahmedabad,2,28.2,15,47.94,UPI
+ORD00939,25-12-2025,CUST0134,Hoodie,Clothing,North,Delhi,3,37.23,10,100.52,Card
+ORD00681,26-12-2025,CUST0069,Running Shoes,Footwear,North,Chandigarh,6,68.08,5,388.06,Card
+ORD00725,26-12-2025,CUST0127,Headphones,Electronics,West,Ahmedabad,2,57.52,5,109.29,Net Banking
+ORD00083,27-12-2025,CUST0086,Desk Organizer,Stationery,East,Bhubaneswar,6,12.17,15,62.07,Card
+ORD00656,28-12-2025,CUST0059,Keyboard,Electronics,South,Kochi,6,32.74,15,166.97,Card
+ORD00903,28-12-2025,CUST0151,Wireless Mouse,Electronics,South,Hyderabad,3,19.11,5,54.46,UPI
+ORD00455,29-12-2025,CUST0044,Wireless Mouse,Electronics,West,Ahmedabad,6,17.78,5,101.35,UPI
+ORD00607,30-12-2025,CUST0006,Water Bottle,Accessories,North,Jaipur,4,13.47,15,45.8,UPI
+ORD00830,30-12-2025,CUST0016,Storage Box,Home & Kitchen,North,Jaipur,4,16.53,15,56.2,Cash
+ORD00890,30-12-2025,CUST0114,Coffee Mug,Home & Kitchen,West,Surat,1,9.48,0,9.48,UPI
+ORD00385,31-12-2025,CUST0247,Water Bottle,Accessories,West,Surat,8,13.73,15,93.36,Cash
+ORD00954,31-12-2025,CUST0109,Storage Box,Home & Kitchen,West,Mumbai,2,16.47,0,32.94,Cash
+ORD00291,03-01-2026,CUST0196,Storage Box,Home & Kitchen,West,Surat,2,15.8,0,31.6,Net Banking
+ORD00105,04-01-2026,CUST0097,Notebook,Stationery,North,Chandigarh,2,3.25,0,6.5,UPI
+ORD00367,04-01-2026,CUST0025,Headphones,Electronics,South,Hyderabad,3,58.02,0,174.06,Card
+ORD00688,05-01-2026,CUST0108,Bluetooth Speaker,Electronics,North,Chandigarh,3,39.05,20,93.72,UPI
+ORD00622,06-01-2026,CUST0164,Cotton T-Shirt,Clothing,East,Patna,5,14.24,0,71.2,UPI
+ORD00782,06-01-2026,CUST0237,Casual Shoes,Footwear,West,Pune,1,55.15,0,55.15,UPI
+ORD00323,08-01-2026,CUST0108,Notebook,Stationery,East,Patna,6,3.66,0,21.96,Card
+ORD00042,09-01-2026,CUST0232,Casual Shoes,Footwear,North,Jaipur,1,56.88,0,56.88,UPI
+ORD00243,09-01-2026,CUST0181,Notebook,Stationery,South,Bengaluru,1,3.67,20,2.94,Net Banking
+ORD00557,09-01-2026,CUST0101,Cotton T-Shirt,Clothing,North,Delhi,6,15.29,0,91.74,UPI
+ORD00395,10-01-2026,CUST0079,Coffee Mug,Home & Kitchen,South,Hyderabad,3,10.14,0,30.42,UPI
+ORD00672,10-01-2026,CUST0086,Headphones,Electronics,North,Lucknow,4,63.51,5,241.34,UPI
+ORD00267,12-01-2026,CUST0051,USB-C Hub,Electronics,East,Bhubaneswar,3,47.59,15,121.35,Card
+ORD00412,13-01-2026,CUST0138,Ball Pen Pack,Stationery,North,Jaipur,1,2.65,0,2.65,UPI
+ORD00147,15-01-2026,CUST0092,Water Bottle,Accessories,East,Patna,3,13.56,20,32.54,Cash
+ORD00959,15-01-2026,CUST0215,Backpack,Accessories,West,Pune,3,26.46,0,79.38,UPI
+ORD00469,16-01-2026,CUST0009,Backpack,Accessories,North,Jaipur,2,26.23,10,47.21,UPI
+ORD00814,17-01-2026,CUST0031,Headphones,Electronics,West,Surat,5,61.36,0,306.8,Net Banking
+ORD00044,18-01-2026,CUST0097,Jeans,Clothing,West,Ahmedabad,3,44.4,5,126.54,Card
+ORD00047,18-01-2026,CUST0134,Water Bottle,Accessories,West,Pune,5,14.34,10,64.53,Card
+ORD00854,18-01-2026,CUST0189,Cotton T-Shirt,Clothing,West,Pune,10,16.13,0,161.3,UPI
+ORD00138,19-01-2026,CUST0239,Desk Organizer,Stationery,North,Delhi,2,11.29,0,22.58,Card
+ORD00399,20-01-2026,CUST0019,Cotton T-Shirt,Clothing,South,Hyderabad,6,14.72,15,75.07,Cash
+ORD00996,20-01-2026,CUST0194,Headphones,Electronics,North,Chandigarh,1,59.92,5,56.92,UPI
+ORD00152,23-01-2026,CUST0064,Yoga Mat,Sports,West,Pune,4,23.59,5,89.64,Card
+ORD00474,25-01-2026,CUST0185,Wrist Watch,Accessories,East,Kolkata,3,72.5,0,217.5,UPI
+ORD00577,25-01-2026,CUST0212,Headphones,Electronics,South,Kochi,1,57.99,0,57.99,UPI
+ORD00442,26-01-2026,CUST0213,Cotton T-Shirt,Clothing,North,Delhi,6,15.9,15,81.09,Net Banking
+ORD00337,27-01-2026,CUST0126,Water Bottle,Accessories,West,Surat,2,14.66,5,27.85,Net Banking
+ORD00969,27-01-2026,CUST0097,Keyboard,Electronics,North,Delhi,2,33.14,0,66.28,Card
+ORD00088,30-01-2026,CUST0073,Storage Box,Home & Kitchen,North,Delhi,3,17.2,20,41.28,Cash
+ORD00616,31-01-2026,CUST0131,Desk Organizer,Stationery,West,Surat,2,12.84,10,23.11,Cash
+ORD00758,31-01-2026,CUST0004,Cotton T-Shirt,Clothing,West,Surat,3,15.54,0,46.62,Card
+ORD00972,01-02-2026,CUST0124,USB-C Hub,Electronics,West,Mumbai,1,44.33,10,39.9,UPI
+ORD00012,02-02-2026,CUST0204,USB-C Hub,Electronics,South,Chennai,4,46.18,0,184.72,UPI
+ORD00326,02-02-2026,CUST0106,Keyboard,Electronics,West,Mumbai,1,33.84,10,30.46,UPI
+ORD00403,03-02-2026,CUST0231,Water Bottle,Accessories,West,Surat,2,14.22,5,27.02,UPI
+ORD00491,03-02-2026,CUST0141,Bluetooth Speaker,Electronics,North,Delhi,10,37.43,0,374.3,UPI
+ORD00174,05-02-2026,CUST0079,Ball Pen Pack,Stationery,South,Bengaluru,2,2.7,5,5.13,Card
+ORD00376,05-02-2026,CUST0021,Cotton T-Shirt,Clothing,North,Lucknow,2,14.49,0,28.98,Card
+ORD00148,06-02-2026,CUST0105,Running Shoes,Footwear,North,Jaipur,4,68.1,15,231.54,Card
+ORD00881,06-02-2026,CUST0164,Wireless Mouse,Electronics,South,Kochi,2,18.71,15,31.81,Card
+ORD00247,07-02-2026,CUST0217,Ball Pen Pack,Stationery,South,Kochi,2,2.6,0,5.2,UPI
+ORD00361,07-02-2026,CUST0038,Desk Organizer,Stationery,West,Mumbai,2,12.24,15,20.81,Net Banking
+ORD00185,10-02-2026,CUST0081,Yoga Mat,Sports,North,Jaipur,2,22.56,5,42.86,UPI
+ORD00009,11-02-2026,CUST0118,Wrist Watch,Accessories,North,Chandigarh,1,70.37,10,63.33,Card
+ORD00111,11-02-2026,CUST0214,Keyboard,Electronics,West,Mumbai,3,33.79,0,101.37,Card
+ORD00800,11-02-2026,CUST0144,Casual Shoes,Footwear,West,Surat,3,57.59,0,172.77,UPI
+ORD00501,12-02-2026,CUST0142,Yoga Mat,Sports,North,Delhi,1,22.51,10,20.26,Card
+ORD00534,14-02-2026,CUST0064,Backpack,Accessories,East,Kolkata,3,26.51,20,63.62,Card
+ORD00382,15-02-2026,CUST0100,Cotton T-Shirt,Clothing,West,Mumbai,2,15.27,5,29.01,UPI
+ORD00525,16-02-2026,CUST0087,USB-C Hub,Electronics,North,Delhi,2,45.8,0,91.6,Cash
+ORD00017,18-02-2026,CUST0180,Jeans,Clothing,West,Mumbai,1,44.4,10,39.96,UPI
+ORD00031,19-02-2026,CUST0185,Hoodie,Clothing,South,Bengaluru,1,36.7,10,33.03,UPI
+ORD00242,21-02-2026,CUST0062,Wrist Watch,Accessories,North,Lucknow,2,78.44,15,133.35,Cash
+ORD00018,22-02-2026,CUST0011,USB-C Hub,Electronics,South,Kochi,3,42.01,0,126.03,Card
+ORD00117,22-02-2026,CUST0135,Coffee Mug,Home & Kitchen,East,Bhubaneswar,1,10.1,15,8.58,Card
+ORD00697,22-02-2026,CUST0171,Headphones,Electronics,South,Hyderabad,3,59.51,0,178.53,UPI
+ORD00363,23-02-2026,CUST0128,Casual Shoes,Footwear,East,Guwahati,4,52.94,0,211.76,Card
+ORD00419,24-02-2026,CUST0052,Backpack,Accessories,South,Hyderabad,2,28.88,5,54.87,Card
+ORD00479,25-02-2026,CUST0030,USB-C Hub,Electronics,South,Hyderabad,4,44.23,0,176.92,UPI
+ORD00520,25-02-2026,CUST0202,Water Bottle,Accessories,North,Jaipur,1,14.72,0,14.72,Card
+ORD00020,26-02-2026,CUST0196,Storage Box,Home & Kitchen,North,Jaipur,1,17.17,5,16.31,UPI
+ORD00586,27-02-2026,CUST0074,Headphones,Electronics,West,Mumbai,3,60.76,15,154.94,Card
+ORD00766,02-03-2026,CUST0162,Storage Box,Home & Kitchen,East,Bhubaneswar,2,15.65,10,28.17,UPI
+ORD00438,03-03-2026,CUST0094,Headphones,Electronics,West,Mumbai,2,56.59,15,96.2,UPI
+ORD00451,04-03-2026,CUST0083,Bluetooth Speaker,Electronics,West,Mumbai,2,36.65,0,73.3,UPI
+ORD00920,04-03-2026,CUST0214,Wrist Watch,Accessories,East,Guwahati,2,75.08,0,150.16,Card
+ORD00292,06-03-2026,CUST0159,Yoga Mat,Sports,West,Pune,4,21.24,10,76.46,Net Banking
+ORD00838,06-03-2026,CUST0169,Water Bottle,Accessories,West,Ahmedabad,1,14.33,10,12.9,UPI
+ORD00941,06-03-2026,CUST0065,Casual Shoes,Footwear,South,Hyderabad,4,51.22,5,194.64,UPI
+ORD00036,07-03-2026,CUST0163,Hoodie,Clothing,East,Kolkata,2,34.3,5,65.17,Cash
+ORD00427,09-03-2026,CUST0138,Cotton T-Shirt,Clothing,West,Ahmedabad,1,14.38,0,14.38,UPI
+ORD00193,10-03-2026,CUST0030,Cotton T-Shirt,Clothing,East,Kolkata,2,14.69,0,29.38,Cash
+ORD00258,12-03-2026,CUST0169,Backpack,Accessories,South,Hyderabad,3,26.37,10,71.2,Card
+ORD00823,12-03-2026,CUST0014,Ball Pen Pack,Stationery,West,Surat,1,2.8,0,2.8,UPI
+ORD00069,13-03-2026,CUST0055,Hoodie,Clothing,North,Lucknow,3,34.51,0,103.53,Card
+ORD00674,13-03-2026,CUST0087,Notebook,Stationery,West,Ahmedabad,6,3.54,0,21.24,Card
+ORD00885,13-03-2026,CUST0122,Hoodie,Clothing,South,Hyderabad,5,32.96,0,164.8,UPI
+ORD00731,14-03-2026,CUST0232,Backpack,Accessories,West,Surat,4,29.95,0,119.8,Card
+ORD00715,16-03-2026,CUST0042,Coffee Mug,Home & Kitchen,North,Chandigarh,1,9.75,10,8.78,UPI
+ORD00720,16-03-2026,CUST0222,Ball Pen Pack,Stationery,North,Chandigarh,1,2.98,0,2.98,Cash
+ORD00065,17-03-2026,CUST0044,Keyboard,Electronics,West,Mumbai,1,33.97,10,30.57,UPI
+ORD00679,17-03-2026,CUST0133,Coffee Mug,Home & Kitchen,North,Delhi,5,8.91,0,44.55,UPI
+ORD00414,18-03-2026,CUST0244,Coffee Mug,Home & Kitchen,East,Bhubaneswar,3,10.24,0,30.72,UPI
+ORD00644,18-03-2026,CUST0103,Hoodie,Clothing,North,Lucknow,2,32.93,0,65.86,UPI
+ORD00496,19-03-2026,CUST0110,Keyboard,Electronics,South,Kochi,2,31.03,20,49.65,UPI
+ORD00518,20-03-2026,CUST0168,Wrist Watch,Accessories,East,Bhubaneswar,2,74.41,15,126.5,Card
+ORD00658,21-03-2026,CUST0175,Water Bottle,Accessories,North,Jaipur,6,15.09,10,81.49,UPI
+ORD00787,23-03-2026,CUST0101,Water Bottle,Accessories,West,Mumbai,5,13.69,0,68.45,Cash
+ORD00591,24-03-2026,CUST0006,Hoodie,Clothing,South,Chennai,2,35.06,5,66.61,Card
+ORD00960,24-03-2026,CUST0157,Wireless Mouse,Electronics,South,Hyderabad,5,19.21,15,81.64,UPI
+ORD00950,25-03-2026,CUST0230,Cotton T-Shirt,Clothing,West,Ahmedabad,1,13.97,0,13.97,UPI
+ORD00985,25-03-2026,CUST0053,Backpack,Accessories,South,Kochi,3,27.2,0,81.6,UPI
+ORD00377,26-03-2026,CUST0053,Wrist Watch,Accessories,East,Patna,3,74.14,5,211.3,Cash
+ORD00254,27-03-2026,CUST0179,Wireless Mouse,Electronics,South,Kochi,5,18.91,5,89.82,UPI
+ORD00761,29-03-2026,CUST0037,Hoodie,Clothing,West,Pune,5,32.43,0,162.15,Card
+ORD00010,30-03-2026,CUST0008,Coffee Mug,Home & Kitchen,South,Hyderabad,3,9.59,0,28.77,UPI
+ORD00435,30-03-2026,CUST0112,Coffee Mug,Home & Kitchen,West,Mumbai,2,10.14,10,18.25,Cash
+ORD00641,31-03-2026,CUST0071,Running Shoes,Footwear,North,Chandigarh,4,65.19,15,221.65,Cash
+ORD00872,01-04-2026,CUST0212,Wireless Mouse,Electronics,North,Chandigarh,1,18.66,0,18.66,Cash
+ORD00077,03-04-2026,CUST0041,Casual Shoes,Footwear,North,Jaipur,1,51.49,5,48.92,UPI
+ORD00821,03-04-2026,CUST0017,Wireless Mouse,Electronics,South,Hyderabad,4,19.67,10,70.81,UPI
+ORD00234,04-04-2026,CUST0101,Wrist Watch,Accessories,East,Patna,4,80.8,0,323.2,Net Banking
+ORD00804,04-04-2026,CUST0184,Wrist Watch,Accessories,West,Mumbai,3,69.12,5,196.99,Cash
+ORD00729,05-04-2026,CUST0074,Casual Shoes,Footwear,South,Kochi,5,57.13,5,271.37,UPI
+ORD00071,08-04-2026,CUST0138,Wrist Watch,Accessories,South,Chennai,3,72.79,10,196.53,UPI
+ORD00214,08-04-2026,CUST0215,Cotton T-Shirt,Clothing,South,Bengaluru,4,14.83,10,53.39,Card
+ORD00462,08-04-2026,CUST0130,Notebook,Stationery,West,Surat,2,3.47,0,6.94,UPI
+ORD00406,09-04-2026,CUST0197,Yoga Mat,Sports,South,Bengaluru,2,21.55,0,43.1,UPI
+ORD00982,09-04-2026,CUST0110,Water Bottle,Accessories,West,Mumbai,3,14.41,5,41.07,UPI
+ORD00287,10-04-2026,CUST0036,Notebook,Stationery,East,Bhubaneswar,1,3.72,5,3.53,UPI
+ORD00576,11-04-2026,CUST0128,Backpack,Accessories,East,Bhubaneswar,3,27.91,15,71.17,UPI
+ORD00162,12-04-2026,CUST0024,Hoodie,Clothing,South,Bengaluru,10,37.8,5,359.1,Card
+ORD00210,12-04-2026,CUST0181,Bluetooth Speaker,Electronics,West,Ahmedabad,3,38.59,0,115.77,UPI
+ORD00426,12-04-2026,CUST0154,Bluetooth Speaker,Electronics,South,Bengaluru,4,40.35,15,137.19,UPI
+ORD00543,12-04-2026,CUST0069,USB-C Hub,Electronics,North,Delhi,3,47,0,141,UPI
+ORD00989,12-04-2026,CUST0198,Wireless Mouse,Electronics,North,Delhi,2,18.78,10,33.8,UPI
+ORD00970,13-04-2026,CUST0190,Coffee Mug,Home & Kitchen,West,Pune,2,9.43,10,16.97,Cash
+ORD00308,14-04-2026,CUST0151,Notebook,Stationery,West,Ahmedabad,1,3.65,10,3.29,Cash
+ORD00488,16-04-2026,CUST0075,Hoodie,Clothing,West,Mumbai,1,35.06,0,35.06,UPI
+ORD00624,16-04-2026,CUST0119,Casual Shoes,Footwear,North,Jaipur,8,56.11,0,448.88,Card
+ORD00639,16-04-2026,CUST0070,Desk Organizer,Stationery,West,Ahmedabad,10,11.49,15,97.67,Card
+ORD00637,17-04-2026,CUST0147,Running Shoes,Footwear,South,Hyderabad,3,66.2,0,198.6,UPI
+ORD00653,17-04-2026,CUST0144,Coffee Mug,Home & Kitchen,West,Ahmedabad,4,8.8,5,33.44,UPI
+ORD00796,18-04-2026,CUST0038,Storage Box,Home & Kitchen,West,Surat,1,15.22,15,12.94,UPI
+ORD00215,19-04-2026,CUST0107,Backpack,Accessories,North,Chandigarh,3,30.06,0,90.18,Cash
+ORD00315,19-04-2026,CUST0047,Keyboard,Electronics,West,Mumbai,1,34.24,15,29.1,UPI
+ORD00349,20-04-2026,CUST0041,Bluetooth Speaker,Electronics,North,Jaipur,2,40.6,20,64.96,UPI
+ORD00855,21-04-2026,CUST0085,Wireless Mouse,Electronics,West,Pune,2,18.62,15,31.65,Card
+ORD00420,22-04-2026,CUST0062,Casual Shoes,Footwear,East,Guwahati,2,52.46,0,104.92,UPI
+ORD00852,22-04-2026,CUST0125,Backpack,Accessories,West,Ahmedabad,2,25.82,0,51.64,UPI
+ORD00757,23-04-2026,CUST0061,Desk Organizer,Stationery,East,Patna,4,12.16,20,38.91,UPI
+ORD00023,25-04-2026,CUST0193,Table Lamp,Home & Kitchen,West,Ahmedabad,2,27.69,10,49.84,UPI
+ORD00094,25-04-2026,CUST0214,Storage Box,Home & Kitchen,East,Guwahati,1,16.9,0,16.9,UPI
+ORD00417,26-04-2026,CUST0214,Bluetooth Speaker,Electronics,North,Jaipur,2,36.85,0,73.7,UPI
+ORD00519,26-04-2026,CUST0242,Headphones,Electronics,East,Guwahati,3,56.07,0,168.21,Card
+ORD00948,29-04-2026,CUST0199,Table Lamp,Home & Kitchen,South,Bengaluru,1,28.65,5,27.22,UPI
+ORD00146,30-04-2026,CUST0224,Keyboard,Electronics,West,Mumbai,5,29.65,5,140.84,Cash
+ORD00967,30-04-2026,CUST0119,Yoga Mat,Sports,East,Bhubaneswar,2,22.5,15,38.25,Cash
+ORD00177,01-05-2026,CUST0106,Ball Pen Pack,Stationery,West,Surat,1,2.62,0,2.62,UPI
+ORD00040,02-05-2026,CUST0219,Wrist Watch,Accessories,North,Chandigarh,2,72.82,5,138.36,Cash
+ORD00502,02-05-2026,CUST0247,Storage Box,Home & Kitchen,South,Bengaluru,2,17.18,10,30.92,Net Banking
+ORD00005,03-05-2026,CUST0093,Cotton T-Shirt,Clothing,West,Ahmedabad,4,16.12,0,64.48,UPI
+ORD00651,03-05-2026,CUST0187,Water Bottle,Accessories,West,Surat,1,14.39,0,14.39,Cash
+ORD00702,03-05-2026,CUST0097,Headphones,Electronics,West,Surat,1,55.42,5,52.65,Net Banking
+ORD00685,04-05-2026,CUST0239,USB-C Hub,Electronics,West,Ahmedabad,2,41.52,0,83.04,UPI
+ORD00922,04-05-2026,CUST0123,Wireless Mouse,Electronics,North,Lucknow,4,17.89,0,71.56,UPI
+ORD00057,05-05-2026,CUST0074,Wireless Mouse,Electronics,North,Jaipur,1,18.36,15,15.61,UPI
+ORD00610,05-05-2026,CUST0199,Casual Shoes,Footwear,South,Hyderabad,3,53.33,10,143.99,Cash
+ORD00817,05-05-2026,CUST0250,Yoga Mat,Sports,East,Kolkata,1,20.94,15,17.8,UPI
+ORD00257,07-05-2026,CUST0073,Water Bottle,Accessories,West,Surat,6,13.54,5,77.18,Card
+ORD00615,07-05-2026,CUST0088,Notebook,Stationery,North,Jaipur,2,3.62,20,5.79,UPI
+ORD00772,07-05-2026,CUST0097,Desk Organizer,Stationery,West,Pune,1,12.35,0,12.35,UPI
+ORD00453,09-05-2026,CUST0152,Keyboard,Electronics,South,Kochi,1,30.41,0,30.41,Net Banking
+ORD00623,09-05-2026,CUST0186,Headphones,Electronics,East,Patna,8,57.24,5,435.02,UPI
+ORD00116,10-05-2026,CUST0002,Table Lamp,Home & Kitchen,West,Mumbai,1,27.03,20,21.62,UPI
+ORD00700,10-05-2026,CUST0223,Table Lamp,Home & Kitchen,West,Pune,2,25.79,5,49,Cash
+ORD00965,10-05-2026,CUST0228,USB-C Hub,Electronics,North,Chandigarh,1,43.35,10,39.02,UPI
+ORD00699,12-05-2026,CUST0071,USB-C Hub,Electronics,West,Ahmedabad,2,48.6,0,97.2,UPI
+ORD00889,12-05-2026,CUST0054,Ball Pen Pack,Stationery,North,Lucknow,1,2.77,5,2.63,Card
+ORD00798,14-05-2026,CUST0180,Water Bottle,Accessories,South,Hyderabad,2,13.61,10,24.5,Net Banking
+ORD00457,15-05-2026,CUST0024,Water Bottle,Accessories,North,Chandigarh,3,13.75,5,39.19,UPI
+ORD00097,16-05-2026,CUST0125,Running Shoes,Footwear,East,Kolkata,3,66.83,15,170.42,UPI
+ORD00086,17-05-2026,CUST0120,Bluetooth Speaker,Electronics,West,Ahmedabad,3,42.01,10,113.43,Cash
+ORD00949,17-05-2026,CUST0205,Casual Shoes,Footwear,West,Pune,4,53.02,0,212.08,UPI
+ORD00978,17-05-2026,CUST0151,Cotton T-Shirt,Clothing,East,Bhubaneswar,10,15.53,0,155.3,UPI
+ORD00327,18-05-2026,CUST0192,Cotton T-Shirt,Clothing,West,Pune,1,14.02,15,11.92,UPI
+ORD00581,18-05-2026,CUST0198,Cotton T-Shirt,Clothing,East,Kolkata,1,15.21,0,15.21,UPI
+ORD00714,18-05-2026,CUST0043,Notebook,Stationery,East,Guwahati,2,3.55,0,7.1,UPI
+ORD00934,19-05-2026,CUST0031,Ball Pen Pack,Stationery,East,Bhubaneswar,1,2.78,0,2.78,Card
+ORD00392,20-05-2026,CUST0044,Notebook,Stationery,North,Chandigarh,3,3.27,15,8.34,Cash
+ORD00552,20-05-2026,CUST0169,Table Lamp,Home & Kitchen,North,Lucknow,1,26.87,0,26.87,UPI
+ORD00115,21-05-2026,CUST0149,Jeans,Clothing,South,Bengaluru,4,40.77,15,138.62,UPI
+ORD00826,21-05-2026,CUST0249,Table Lamp,Home & Kitchen,West,Mumbai,3,27.97,0,83.91,Net Banking
+ORD00250,22-05-2026,CUST0120,Backpack,Accessories,East,Kolkata,3,29.09,5,82.91,UPI
+ORD00592,22-05-2026,CUST0009,Hoodie,Clothing,East,Guwahati,4,34.39,5,130.68,UPI
+ORD00136,23-05-2026,CUST0133,Running Shoes,Footwear,West,Pune,5,72.08,0,360.4,UPI
+ORD00454,23-05-2026,CUST0217,Bluetooth Speaker,Electronics,South,Bengaluru,10,40.11,0,401.1,UPI
+ORD00839,26-05-2026,CUST0073,Water Bottle,Accessories,South,Hyderabad,1,13.32,10,11.99,UPI
+ORD00924,26-05-2026,CUST0063,Ball Pen Pack,Stationery,South,Chennai,1,2.83,15,2.41,Cash
+ORD00953,26-05-2026,CUST0212,Cotton T-Shirt,Clothing,West,Ahmedabad,4,14.94,0,59.76,UPI
+ORD00378,27-05-2026,CUST0073,Cotton T-Shirt,Clothing,West,Mumbai,4,15.18,15,51.61,Cash
+ORD00056,28-05-2026,CUST0160,Wireless Mouse,Electronics,East,Guwahati,8,17.37,15,118.12,UPI
+ORD00316,28-05-2026,CUST0250,Ball Pen Pack,Stationery,North,Chandigarh,2,2.65,0,5.3,UPI
+ORD00087,30-05-2026,CUST0029,Wrist Watch,Accessories,East,Kolkata,8,78.38,15,532.98,Cash
+ORD00314,30-05-2026,CUST0017,Desk Organizer,Stationery,North,Delhi,1,12.19,10,10.97,Card
+ORD00351,30-05-2026,CUST0135,Storage Box,Home & Kitchen,South,Kochi,3,16.74,10,45.2,Card
+ORD00471,30-05-2026,CUST0242,Storage Box,Home & Kitchen,North,Delhi,3,15.98,5,45.54,Cash
+ORD00575,30-05-2026,CUST0226,Ball Pen Pack,Stationery,West,Mumbai,1,2.66,0,2.66,Cash
+ORD00769,31-05-2026,CUST0175,Cotton T-Shirt,Clothing,West,Ahmedabad,1,15.79,0,15.79,Cash
+ORD00354,01-06-2026,CUST0036,Wireless Mouse,Electronics,East,Guwahati,3,18.11,0,54.33,UPI
+ORD00626,01-06-2026,CUST0131,Backpack,Accessories,West,Ahmedabad,1,29.78,0,29.78,UPI
+ORD00991,01-06-2026,CUST0177,Backpack,Accessories,West,Surat,3,28.88,10,77.98,Net Banking
+ORD00049,03-06-2026,CUST0240,Storage Box,Home & Kitchen,West,Ahmedabad,1,17.12,0,17.12,Cash
+ORD00120,03-06-2026,CUST0105,Wrist Watch,Accessories,South,Bengaluru,3,78.1,20,187.44,Card
+ORD00598,03-06-2026,CUST0230,Bluetooth Speaker,Electronics,East,Bhubaneswar,1,40.24,5,38.23,Cash
+ORD00717,03-06-2026,CUST0122,Yoga Mat,Sports,West,Ahmedabad,1,21.27,5,20.21,Card
+ORD00456,04-06-2026,CUST0049,Casual Shoes,Footwear,West,Mumbai,5,50.92,0,254.6,UPI
+ORD00055,05-06-2026,CUST0120,USB-C Hub,Electronics,North,Chandigarh,3,48.14,10,129.98,UPI
+ORD00584,05-06-2026,CUST0135,Notebook,Stationery,West,Mumbai,2,3.52,15,5.98,Card
+ORD00773,05-06-2026,CUST0205,Desk Organizer,Stationery,North,Chandigarh,2,11.35,0,22.7,UPI
+ORD00235,06-06-2026,CUST0051,Yoga Mat,Sports,West,Surat,4,20.58,5,78.2,UPI
+ORD00755,07-06-2026,CUST0095,Coffee Mug,Home & Kitchen,West,Surat,8,9.2,20,58.88,UPI
+ORD00048,09-06-2026,CUST0034,Bluetooth Speaker,Electronics,West,Ahmedabad,1,40.22,15,34.19,Card
+ORD00064,09-06-2026,CUST0246,Jeans,Clothing,West,Pune,1,40.46,10,36.41,Card
+ORD00353,09-06-2026,CUST0085,Wireless Mouse,Electronics,West,Mumbai,5,18.78,5,89.2,UPI
+ORD00927,09-06-2026,CUST0165,Hoodie,Clothing,East,Kolkata,8,37.18,0,297.44,UPI
+ORD00216,10-06-2026,CUST0033,Wireless Mouse,Electronics,North,Jaipur,2,17.66,10,31.79,UPI
+ORD00405,10-06-2026,CUST0207,Wrist Watch,Accessories,South,Bengaluru,1,74.41,5,70.69,Card
+ORD00619,14-06-2026,CUST0235,Wireless Mouse,Electronics,West,Pune,5,19.74,0,98.7,UPI
+ORD00935,15-06-2026,CUST0130,Casual Shoes,Footwear,North,Chandigarh,6,51.81,15,264.23,UPI
+ORD00824,16-06-2026,CUST0090,Ball Pen Pack,Stationery,East,Guwahati,6,2.79,0,16.74,Card
+ORD00499,17-06-2026,CUST0001,Ball Pen Pack,Stationery,South,Kochi,1,2.8,5,2.66,Cash
+ORD00512,17-06-2026,CUST0101,Cotton T-Shirt,Clothing,West,Pune,1,15.64,10,14.08,Card
+ORD00739,17-06-2026,CUST0157,Notebook,Stationery,North,Lucknow,1,3.41,10,3.07,Cash
+ORD00785,17-06-2026,CUST0081,Storage Box,Home & Kitchen,North,Lucknow,2,16.42,0,32.84,Cash
+ORD00825,17-06-2026,CUST0132,Jeans,Clothing,North,Lucknow,4,44.53,0,178.12,UPI
+ORD00217,18-06-2026,CUST0240,USB-C Hub,Electronics,South,Bengaluru,6,43.36,0,260.16,UPI
+ORD00233,18-06-2026,CUST0103,Ball Pen Pack,Stationery,North,Chandigarh,2,2.66,0,5.32,UPI
+ORD00923,18-06-2026,CUST0179,Yoga Mat,Sports,South,Bengaluru,2,22.79,5,43.3,UPI
+ORD00988,18-06-2026,CUST0188,Backpack,Accessories,North,Delhi,3,28.75,10,77.62,Cash
+ORD00320,19-06-2026,CUST0093,Running Shoes,Footwear,East,Guwahati,5,64.04,0,320.2,Card
+ORD00342,19-06-2026,CUST0090,Ball Pen Pack,Stationery,West,Ahmedabad,1,2.84,10,2.56,UPI
+ORD00537,21-06-2026,CUST0070,Bluetooth Speaker,Electronics,North,Jaipur,2,38.03,0,76.06,Net Banking
+ORD00962,21-06-2026,CUST0214,USB-C Hub,Electronics,West,Ahmedabad,3,47.2,5,134.52,Cash
+ORD00344,22-06-2026,CUST0139,Table Lamp,Home & Kitchen,South,Hyderabad,6,28.32,0,169.92,UPI
+ORD00812,23-06-2026,CUST0044,Notebook,Stationery,North,Lucknow,2,3.71,0,7.42,Card
+ORD00503,24-06-2026,CUST0192,Running Shoes,Footwear,East,Guwahati,3,64.43,5,183.63,Card
+ORD00629,25-06-2026,CUST0187,Backpack,Accessories,West,Ahmedabad,1,29.25,10,26.32,UPI
+ORD00531,26-06-2026,CUST0209,Bluetooth Speaker,Electronics,East,Guwahati,10,40.59,15,345.02,Cash
+ORD00265,27-06-2026,CUST0190,Notebook,Stationery,North,Delhi,1,3.73,5,3.54,Cash
+ORD00271,27-06-2026,CUST0045,USB-C Hub,Electronics,West,Surat,3,41.55,0,124.65,Card
+ORD00458,28-06-2026,CUST0233,Wrist Watch,Accessories,East,Patna,6,80,10,432,UPI
+ORD00223,29-06-2026,CUST0217,Wrist Watch,Accessories,West,Surat,6,74.98,10,404.89,Net Banking
+ORD00156,30-06-2026,CUST0061,Yoga Mat,Sports,South,Hyderabad,4,21.93,5,83.33,Card
+ORD00818,30-06-2026,CUST0201,Cotton T-Shirt,Clothing,West,Ahmedabad,1,13.96,15,11.87,Cash
+ORD00898,04-07-2026,CUST0210,Desk Organizer,Stationery,West,Ahmedabad,1,11.79,0,11.79,Card
+ORD00648,05-07-2026,CUST0126,Table Lamp,Home & Kitchen,North,Chandigarh,2,27.67,5,52.57,UPI
+ORD00112,06-07-2026,CUST0114,Running Shoes,Footwear,West,Pune,5,65.33,15,277.65,Card
+ORD00356,06-07-2026,CUST0240,Jeans,Clothing,North,Lucknow,4,39.38,5,149.64,UPI
+ORD00908,06-07-2026,CUST0069,Casual Shoes,Footwear,South,Kochi,6,56.27,5,320.74,Card
+ORD00930,06-07-2026,CUST0148,Casual Shoes,Footwear,East,Patna,1,57.83,0,57.83,Card
+ORD00973,06-07-2026,CUST0198,Notebook,Stationery,East,Guwahati,3,3.75,5,10.69,UPI
+ORD00092,07-07-2026,CUST0013,Table Lamp,Home & Kitchen,South,Chennai,5,28.03,10,126.14,UPI
+ORD00716,07-07-2026,CUST0059,Table Lamp,Home & Kitchen,North,Delhi,3,27.87,0,83.61,Card
+ORD00993,07-07-2026,CUST0223,Hoodie,Clothing,North,Lucknow,4,36.2,10,130.32,Card
+ORD00231,08-07-2026,CUST0054,Hoodie,Clothing,West,Ahmedabad,4,34.32,15,116.69,UPI
+ORD00763,08-07-2026,CUST0070,Notebook,Stationery,North,Delhi,4,3.59,15,12.21,UPI
+ORD00843,09-07-2026,CUST0016,Table Lamp,Home & Kitchen,West,Ahmedabad,1,28.47,5,27.05,Cash
+ORD00864,11-07-2026,CUST0099,Hoodie,Clothing,West,Ahmedabad,10,35.16,0,351.6,UPI
+ORD00240,12-07-2026,CUST0220,USB-C Hub,Electronics,West,Surat,6,46.64,5,265.85,Card
+ORD00050,13-07-2026,CUST0148,Backpack,Accessories,North,Chandigarh,4,30,0,120,UPI
+ORD00393,13-07-2026,CUST0009,Water Bottle,Accessories,North,Lucknow,1,13.3,5,12.63,UPI
+ORD00437,13-07-2026,CUST0038,Wireless Mouse,Electronics,South,Bengaluru,3,18.49,5,52.7,UPI
+ORD00124,14-07-2026,CUST0217,Wrist Watch,Accessories,South,Hyderabad,3,70.26,15,179.16,Cash
+ORD00756,15-07-2026,CUST0084,Bluetooth Speaker,Electronics,West,Pune,3,37.8,5,107.73,UPI
+ORD00489,16-07-2026,CUST0086,Keyboard,Electronics,South,Chennai,1,33.79,15,28.72,Card
+ORD00886,17-07-2026,CUST0127,Water Bottle,Accessories,North,Delhi,1,13.91,20,11.13,Card
+ORD00952,17-07-2026,CUST0034,Wrist Watch,Accessories,East,Bhubaneswar,2,72.99,15,124.08,Cash
+ORD00428,19-07-2026,CUST0141,Storage Box,Home & Kitchen,South,Kochi,5,15.51,5,73.67,UPI
+ORD00926,19-07-2026,CUST0190,Casual Shoes,Footwear,West,Pune,2,51.81,0,103.62,UPI
+ORD00495,20-07-2026,CUST0073,Keyboard,Electronics,West,Mumbai,2,33.48,0,66.96,Cash
+ORD00540,20-07-2026,CUST0190,Water Bottle,Accessories,South,Kochi,2,14.46,0,28.92,Net Banking
+ORD00226,21-07-2026,CUST0223,Bluetooth Speaker,Electronics,West,Surat,5,42.09,15,178.88,UPI
+ORD00121,23-07-2026,CUST0223,Wireless Mouse,Electronics,West,Ahmedabad,3,18.23,0,54.69,UPI
+ORD00203,23-07-2026,CUST0243,Casual Shoes,Footwear,West,Surat,3,54.38,15,138.67,Card
+ORD01000,23-07-2026,CUST0216,Hoodie,Clothing,North,Lucknow,5,36.32,0,181.6,Cash
+ORD00545,24-07-2026,CUST0016,Notebook,Stationery,East,Kolkata,3,3.3,5,9.4,UPI
+ORD00846,24-07-2026,CUST0117,Storage Box,Home & Kitchen,North,Chandigarh,4,16.94,0,67.76,UPI
+ORD00379,25-07-2026,CUST0106,Casual Shoes,Footwear,South,Bengaluru,3,56.99,20,136.78,Cash
+ORD00533,25-07-2026,CUST0190,Hoodie,Clothing,South,Bengaluru,8,33.59,10,241.85,Net Banking
+ORD00809,25-07-2026,CUST0004,Hoodie,Clothing,East,Patna,1,36.38,0,36.38,Card
+ORD00966,25-07-2026,CUST0011,Desk Organizer,Stationery,West,Ahmedabad,5,11.83,0,59.15,Card
+ORD00073,26-07-2026,CUST0029,Notebook,Stationery,North,Delhi,2,3.69,5,7.01,UPI
+ORD00208,26-07-2026,CUST0087,Wrist Watch,Accessories,West,Surat,3,79.37,20,190.49,UPI
+ORD00513,26-07-2026,CUST0074,Running Shoes,Footwear,East,Bhubaneswar,2,67.83,10,122.09,Cash
+ORD00748,26-07-2026,CUST0179,Yoga Mat,Sports,West,Ahmedabad,6,21.67,0,130.02,Card
+ORD00676,29-07-2026,CUST0080,Cotton T-Shirt,Clothing,West,Surat,1,15.25,0,15.25,Net Banking
+ORD00307,30-07-2026,CUST0249,Cotton T-Shirt,Clothing,South,Kochi,2,16.03,0,32.06,Cash
+ORD00514,30-07-2026,CUST0218,Headphones,Electronics,West,Pune,1,54.7,20,43.76,Cash
+ORD00601,30-07-2026,CUST0188,Keyboard,Electronics,West,Ahmedabad,1,32.59,10,29.33,UPI
+ORD00694,30-07-2026,CUST0116,Keyboard,Electronics,South,Hyderabad,1,29.88,20,23.9,Card
+ORD00096,31-07-2026,CUST0035,Backpack,Accessories,South,Hyderabad,10,27.09,0,270.9,Card
+ORD00197,01-08-2026,CUST0218,Headphones,Electronics,North,Lucknow,8,55.04,10,396.29,Card
+ORD00277,02-08-2026,CUST0151,Wrist Watch,Accessories,South,Hyderabad,4,70.23,5,266.87,UPI
+ORD00387,03-08-2026,CUST0058,Cotton T-Shirt,Clothing,North,Jaipur,4,14.92,15,50.73,UPI
+ORD00461,03-08-2026,CUST0202,Wrist Watch,Accessories,West,Ahmedabad,4,77.35,0,309.4,Card
+ORD00712,03-08-2026,CUST0078,Hoodie,Clothing,West,Pune,6,37.3,0,223.8,UPI
+ORD00884,03-08-2026,CUST0180,Desk Organizer,Stationery,North,Delhi,3,11.42,10,30.83,UPI
+ORD00915,04-08-2026,CUST0132,Wrist Watch,Accessories,North,Delhi,1,71.49,0,71.49,UPI
+ORD00703,05-08-2026,CUST0102,Keyboard,Electronics,West,Surat,4,32.86,15,111.72,UPI
+ORD00141,08-08-2026,CUST0231,USB-C Hub,Electronics,East,Guwahati,4,44.78,0,179.12,UPI
+ORD00957,08-08-2026,CUST0031,Running Shoes,Footwear,East,Bhubaneswar,2,65.6,0,131.2,Card
+ORD00241,09-08-2026,CUST0060,Wireless Mouse,Electronics,South,Kochi,4,17.87,0,71.48,Card
+ORD00386,09-08-2026,CUST0173,Jeans,Clothing,West,Ahmedabad,1,41.28,15,35.09,Card
+ORD00617,09-08-2026,CUST0197,Hoodie,Clothing,West,Ahmedabad,1,35.67,15,30.32,Cash
+ORD00828,09-08-2026,CUST0193,Hoodie,Clothing,North,Lucknow,4,32.94,0,131.76,Card
+ORD00091,11-08-2026,CUST0028,Backpack,Accessories,East,Bhubaneswar,1,27.43,0,27.43,Card
+ORD00618,12-08-2026,CUST0051,Coffee Mug,Home & Kitchen,North,Lucknow,3,9.68,0,29.04,Card
+ORD00730,13-08-2026,CUST0128,Cotton T-Shirt,Clothing,South,Hyderabad,2,14.2,0,28.4,Cash
+ORD00754,13-08-2026,CUST0145,Coffee Mug,Home & Kitchen,East,Guwahati,5,9.32,10,41.94,Card
+ORD00075,14-08-2026,CUST0151,Backpack,Accessories,West,Surat,5,27.43,0,137.15,UPI
+ORD00334,14-08-2026,CUST0218,Ball Pen Pack,Stationery,North,Delhi,1,2.77,10,2.49,UPI
+ORD00450,14-08-2026,CUST0215,Notebook,Stationery,West,Surat,3,3.63,10,9.8,UPI
+ORD00348,15-08-2026,CUST0175,Keyboard,Electronics,South,Kochi,4,32.44,0,129.76,Net Banking
+ORD00362,15-08-2026,CUST0173,Casual Shoes,Footwear,East,Patna,3,55.04,10,148.61,UPI
+ORD00580,15-08-2026,CUST0099,Table Lamp,Home & Kitchen,North,Delhi,5,26.11,20,104.44,Cash
+ORD00260,16-08-2026,CUST0125,Jeans,Clothing,West,Pune,3,43.75,5,124.69,Card
+ORD00338,17-08-2026,CUST0167,Coffee Mug,Home & Kitchen,West,Surat,1,9.47,15,8.05,Card
+ORD00634,17-08-2026,CUST0208,Jeans,Clothing,East,Guwahati,2,42.51,5,80.77,UPI
+ORD00164,18-08-2026,CUST0188,Table Lamp,Home & Kitchen,South,Bengaluru,5,26.64,0,133.2,Cash
+ORD00200,19-08-2026,CUST0142,Wireless Mouse,Electronics,West,Ahmedabad,1,18.6,15,15.81,UPI
+ORD00541,20-08-2026,CUST0232,Water Bottle,Accessories,West,Pune,6,13.39,5,76.32,Net Banking
+ORD00059,21-08-2026,CUST0163,Hoodie,Clothing,West,Surat,1,37.79,10,34.01,UPI
+ORD00394,21-08-2026,CUST0218,Wrist Watch,Accessories,South,Kochi,1,79.58,10,71.62,Card
+ORD00892,22-08-2026,CUST0010,Keyboard,Electronics,South,Chennai,3,32.72,0,98.16,Cash
+ORD00620,23-08-2026,CUST0128,Wireless Mouse,Electronics,North,Lucknow,1,17.07,0,17.07,Cash
+ORD00791,24-08-2026,CUST0189,Water Bottle,Accessories,North,Jaipur,3,13.66,15,34.83,UPI
+ORD00735,25-08-2026,CUST0233,Ball Pen Pack,Stationery,West,Pune,3,2.83,0,8.49,UPI
+ORD00842,25-08-2026,CUST0130,Cotton T-Shirt,Clothing,West,Mumbai,1,16.12,5,15.31,Cash
+ORD00400,28-08-2026,CUST0170,Jeans,Clothing,East,Patna,3,42.85,0,128.55,Cash
+ORD00647,31-08-2026,CUST0171,Casual Shoes,Footwear,South,Kochi,4,54.5,10,196.2,UPI
+ORD00284,01-09-2026,CUST0065,Bluetooth Speaker,Electronics,North,Delhi,1,39.74,15,33.78,Card
+ORD00859,02-09-2026,CUST0176,Yoga Mat,Sports,South,Kochi,4,23.26,10,83.74,UPI
+ORD00297,03-09-2026,CUST0047,Backpack,Accessories,West,Surat,2,28.14,20,45.02,UPI
+ORD00093,05-09-2026,CUST0008,Headphones,Electronics,South,Hyderabad,1,59.14,10,53.23,UPI
+ORD00369,06-09-2026,CUST0210,Jeans,Clothing,South,Chennai,1,44.86,0,44.86,UPI
+ORD00178,07-09-2026,CUST0090,Table Lamp,Home & Kitchen,West,Pune,2,26.4,0,52.8,UPI
+ORD00336,08-09-2026,CUST0015,Yoga Mat,Sports,West,Ahmedabad,5,20.55,0,102.75,Cash
+ORD00797,08-09-2026,CUST0170,Ball Pen Pack,Stationery,North,Chandigarh,2,2.63,20,4.21,Cash
+ORD00508,09-09-2026,CUST0074,Water Bottle,Accessories,East,Bhubaneswar,3,13.65,5,38.9,Cash
+ORD00942,09-09-2026,CUST0109,Running Shoes,Footwear,East,Bhubaneswar,3,65.33,10,176.39,Cash
+ORD00589,10-09-2026,CUST0200,Desk Organizer,Stationery,North,Chandigarh,2,11.97,20,19.15,Cash
+ORD00904,10-09-2026,CUST0212,Cotton T-Shirt,Clothing,North,Lucknow,1,15.23,0,15.23,Card
+ORD00561,11-09-2026,CUST0141,Running Shoes,Footwear,West,Mumbai,2,72.6,0,145.2,Card
+ORD00649,11-09-2026,CUST0008,Backpack,Accessories,South,Bengaluru,1,27.4,0,27.4,Net Banking
+ORD00827,11-09-2026,CUST0204,USB-C Hub,Electronics,North,Lucknow,1,46.71,15,39.7,Cash
+ORD00925,11-09-2026,CUST0143,Hoodie,Clothing,East,Patna,2,35.6,20,56.96,UPI
+ORD00202,12-09-2026,CUST0211,Table Lamp,Home & Kitchen,West,Pune,4,28.43,20,90.98,Net Banking
+ORD00325,13-09-2026,CUST0211,Jeans,Clothing,South,Hyderabad,3,42.76,10,115.45,Cash
+ORD00440,13-09-2026,CUST0153,Keyboard,Electronics,South,Bengaluru,6,31.17,5,177.67,UPI
+ORD00764,13-09-2026,CUST0181,Storage Box,Home & Kitchen,West,Pune,3,15.48,0,46.44,Cash
+ORD00811,13-09-2026,CUST0226,Coffee Mug,Home & Kitchen,South,Hyderabad,2,9.57,5,18.18,UPI
+ORD00910,13-09-2026,CUST0139,Casual Shoes,Footwear,West,Mumbai,2,53.42,0,106.84,Card
+ORD00029,17-09-2026,CUST0243,Cotton T-Shirt,Clothing,North,Jaipur,1,14.54,10,13.09,Card
+ORD00131,18-09-2026,CUST0239,Ball Pen Pack,Stationery,South,Chennai,6,3.02,20,14.5,UPI
+ORD00863,18-09-2026,CUST0107,Desk Organizer,Stationery,East,Guwahati,6,11.59,0,69.54,UPI
+ORD00192,19-09-2026,CUST0121,Yoga Mat,Sports,North,Chandigarh,2,20.6,10,37.08,Card
+ORD00913,19-09-2026,CUST0051,Bluetooth Speaker,Electronics,West,Mumbai,2,36.68,20,58.69,UPI
+ORD00310,20-09-2026,CUST0082,Wireless Mouse,Electronics,North,Lucknow,2,19.67,5,37.37,Card
+ORD00559,22-09-2026,CUST0119,Water Bottle,Accessories,South,Bengaluru,3,14.72,5,41.95,Cash
+ORD00666,22-09-2026,CUST0172,Backpack,Accessories,East,Bhubaneswar,1,28.33,0,28.33,Net Banking
+ORD00808,23-09-2026,CUST0073,Yoga Mat,Sports,West,Mumbai,2,22.32,0,44.64,UPI
+ORD00431,27-09-2026,CUST0178,Ball Pen Pack,Stationery,West,Ahmedabad,4,2.89,0,11.56,Net Banking
+ORD00224,28-09-2026,CUST0021,Backpack,Accessories,South,Kochi,6,29.31,5,167.07,UPI
+ORD00517,28-09-2026,CUST0040,Wireless Mouse,Electronics,South,Chennai,3,19.08,0,57.24,UPI
+ORD00524,28-09-2026,CUST0053,Water Bottle,Accessories,East,Bhubaneswar,3,13.42,0,40.26,UPI
+ORD00165,30-09-2026,CUST0039,Headphones,Electronics,North,Jaipur,1,62.58,0,62.58,Card
+ORD00371,30-09-2026,CUST0229,Storage Box,Home & Kitchen,South,Hyderabad,3,15.04,0,45.12,UPI
+ORD00861,30-09-2026,CUST0218,Wrist Watch,Accessories,East,Kolkata,1,79.54,15,67.61,UPI
+ORD00742,01-10-2026,CUST0031,Water Bottle,Accessories,North,Chandigarh,3,14.24,10,38.45,Card
+ORD00736,02-10-2026,CUST0165,Keyboard,Electronics,South,Bengaluru,2,34.02,0,68.04,UPI
+ORD00300,05-10-2026,CUST0031,Wireless Mouse,Electronics,West,Pune,2,17.14,5,32.57,UPI
+ORD00767,05-10-2026,CUST0197,Hoodie,Clothing,West,Mumbai,5,37.53,5,178.27,Cash
+ORD00043,07-10-2026,CUST0161,Jeans,Clothing,East,Patna,8,44.03,10,317.02,Cash
+ORD00252,07-10-2026,CUST0053,Bluetooth Speaker,Electronics,East,Bhubaneswar,6,37.95,0,227.7,UPI
+ORD00375,07-10-2026,CUST0233,Casual Shoes,Footwear,South,Hyderabad,5,57.97,0,289.85,Card
+ORD00274,08-10-2026,CUST0165,Coffee Mug,Home & Kitchen,West,Ahmedabad,3,8.97,0,26.91,Card
+ORD00816,08-10-2026,CUST0194,Jeans,Clothing,North,Chandigarh,5,39.03,5,185.39,Card
+ORD00280,09-10-2026,CUST0213,Bluetooth Speaker,Electronics,East,Kolkata,8,39.31,0,314.48,Card
+ORD00981,09-10-2026,CUST0089,Jeans,Clothing,West,Mumbai,1,40.82,5,38.78,Card
+ORD00487,10-10-2026,CUST0063,Water Bottle,Accessories,North,Jaipur,5,14.7,5,69.83,Card
+ORD00829,10-10-2026,CUST0152,Storage Box,Home & Kitchen,North,Lucknow,3,15.73,0,47.19,Cash
+ORD00857,11-10-2026,CUST0204,Water Bottle,Accessories,East,Guwahati,3,13.72,5,39.1,Cash
+ORD00100,12-10-2026,CUST0164,Running Shoes,Footwear,West,Pune,3,70.64,5,201.32,UPI
+ORD00582,12-10-2026,CUST0105,Jeans,Clothing,South,Hyderabad,1,41.28,10,37.15,UPI
+ORD00995,12-10-2026,CUST0099,Headphones,Electronics,North,Jaipur,2,55.94,5,106.29,UPI
+ORD00921,13-10-2026,CUST0039,Table Lamp,Home & Kitchen,North,Delhi,5,28.35,0,141.75,Card
+ORD00452,17-10-2026,CUST0036,Hoodie,Clothing,West,Ahmedabad,2,37.7,20,60.32,Card
+ORD00684,17-10-2026,CUST0080,Casual Shoes,Footwear,East,Kolkata,3,58.03,15,147.98,Cash
+ORD00868,18-10-2026,CUST0203,Ball Pen Pack,Stationery,West,Surat,1,2.58,0,2.58,Card
+ORD00110,19-10-2026,CUST0028,Wireless Mouse,Electronics,West,Surat,1,17.58,0,17.58,Card
+ORD00464,19-10-2026,CUST0087,Cotton T-Shirt,Clothing,North,Jaipur,2,14.08,5,26.75,Cash
+ORD00718,19-10-2026,CUST0159,Coffee Mug,Home & Kitchen,North,Jaipur,5,10.08,10,45.36,Card
+ORD00262,21-10-2026,CUST0113,Wrist Watch,Accessories,North,Chandigarh,2,74.62,20,119.39,UPI
+ORD00484,21-10-2026,CUST0138,Water Bottle,Accessories,East,Guwahati,3,13.33,10,35.99,Net Banking
+ORD00357,22-10-2026,CUST0053,Yoga Mat,Sports,West,Pune,5,22.08,5,104.88,Cash
+ORD00680,22-10-2026,CUST0017,Jeans,Clothing,North,Jaipur,3,41.43,20,99.43,Net Banking
+ORD00862,22-10-2026,CUST0032,Coffee Mug,Home & Kitchen,West,Mumbai,1,9.3,5,8.84,UPI
+ORD00033,23-10-2026,CUST0027,Yoga Mat,Sports,West,Ahmedabad,1,22.19,10,19.97,UPI
+ORD00509,24-10-2026,CUST0126,Wrist Watch,Accessories,North,Chandigarh,3,75.17,10,202.96,Net Banking
+ORD00986,24-10-2026,CUST0091,Jeans,Clothing,West,Mumbai,1,42.68,20,34.14,Card
+ORD00032,25-10-2026,CUST0166,Coffee Mug,Home & Kitchen,West,Pune,2,9.2,5,17.48,Net Banking
+ORD00303,25-10-2026,CUST0061,Keyboard,Electronics,West,Ahmedabad,1,29.64,0,29.64,UPI
+ORD00279,26-10-2026,CUST0004,Storage Box,Home & Kitchen,West,Pune,1,17.09,20,13.67,Cash
+ORD00574,26-10-2026,CUST0063,Bluetooth Speaker,Electronics,West,Pune,1,39.41,5,37.44,UPI
+ORD00109,27-10-2026,CUST0038,Headphones,Electronics,West,Surat,1,58.63,10,52.77,UPI
+ORD00345,28-10-2026,CUST0135,Wrist Watch,Accessories,West,Surat,3,80.7,0,242.1,Card
+ORD00780,28-10-2026,CUST0048,Yoga Mat,Sports,West,Mumbai,3,20.87,10,56.35,UPI
+ORD00532,30-10-2026,CUST0213,Jeans,Clothing,South,Hyderabad,2,42.93,5,81.57,UPI
+ORD00028,31-10-2026,CUST0039,Wireless Mouse,Electronics,West,Ahmedabad,1,17.38,15,14.77,UPI
+ORD00359,01-11-2026,CUST0105,Table Lamp,Home & Kitchen,East,Patna,3,27.61,5,78.69,UPI
+ORD00445,01-11-2026,CUST0165,Wireless Mouse,Electronics,West,Pune,2,17.78,10,32,UPI
+ORD00661,02-11-2026,CUST0156,Storage Box,Home & Kitchen,West,Pune,3,17.02,0,51.06,Cash
+ORD00372,04-11-2026,CUST0115,Casual Shoes,Footwear,North,Chandigarh,8,53.23,10,383.26,Cash
+ORD00836,04-11-2026,CUST0249,Cotton T-Shirt,Clothing,East,Patna,1,14.04,10,12.64,Cash
+ORD00956,04-11-2026,CUST0113,Wireless Mouse,Electronics,North,Chandigarh,5,18.67,5,88.68,UPI
+ORD00909,05-11-2026,CUST0160,Backpack,Accessories,West,Surat,2,27.87,0,55.74,Card
+ORD00248,06-11-2026,CUST0217,Backpack,Accessories,North,Chandigarh,1,29.12,0,29.12,Cash
+ORD00355,06-11-2026,CUST0085,Casual Shoes,Footwear,North,Delhi,2,51.71,0,103.42,Cash
+ORD00917,08-11-2026,CUST0051,Water Bottle,Accessories,North,Jaipur,3,13.23,5,37.71,Cash
+ORD00776,10-11-2026,CUST0090,Casual Shoes,Footwear,South,Bengaluru,5,57.7,5,274.07,UPI
+ORD00997,11-11-2026,CUST0050,Jeans,Clothing,West,Ahmedabad,3,38.82,15,98.99,Cash
+ORD00025,12-11-2026,CUST0235,Headphones,Electronics,West,Ahmedabad,2,59.14,0,118.28,UPI
+ORD00275,12-11-2026,CUST0090,Yoga Mat,Sports,North,Lucknow,2,21.3,5,40.47,UPI
+ORD00568,13-11-2026,CUST0020,Storage Box,Home & Kitchen,West,Pune,1,16.06,0,16.06,UPI
+ORD00422,15-11-2026,CUST0037,Wireless Mouse,Electronics,South,Bengaluru,5,17.47,10,78.61,Net Banking
+ORD00076,16-11-2026,CUST0172,Wrist Watch,Accessories,North,Lucknow,10,78.27,0,782.7,Card
+ORD00099,16-11-2026,CUST0225,Running Shoes,Footwear,North,Jaipur,4,68.44,0,273.76,UPI
+ORD00130,16-11-2026,CUST0064,Keyboard,Electronics,North,Delhi,3,31.98,0,95.94,UPI
+ORD00444,16-11-2026,CUST0083,Keyboard,Electronics,West,Pune,4,32.72,10,117.79,Card
+ORD00550,16-11-2026,CUST0060,Wireless Mouse,Electronics,South,Hyderabad,2,19.19,10,34.54,UPI
+ORD00468,17-11-2026,CUST0177,Casual Shoes,Footwear,West,Pune,3,55.22,10,149.09,Cash
+ORD00015,18-11-2026,CUST0243,Ball Pen Pack,Stationery,West,Ahmedabad,6,2.89,0,17.34,Cash
+ORD00916,19-11-2026,CUST0005,Storage Box,Home & Kitchen,South,Chennai,1,16.38,0,16.38,Cash
+ORD00786,20-11-2026,CUST0043,Casual Shoes,Footwear,West,Ahmedabad,2,49.88,0,99.76,Card
+ORD00034,21-11-2026,CUST0117,Wireless Mouse,Electronics,North,Jaipur,3,19.78,10,53.41,Cash
+ORD00873,22-11-2026,CUST0151,Running Shoes,Footwear,North,Lucknow,8,63.97,0,511.76,UPI
+ORD00416,23-11-2026,CUST0177,Notebook,Stationery,South,Hyderabad,1,3.74,5,3.55,UPI
+ORD00822,23-11-2026,CUST0190,Backpack,Accessories,East,Bhubaneswar,8,25.92,0,207.36,Cash
+ORD00899,23-11-2026,CUST0233,Headphones,Electronics,North,Lucknow,2,62.69,10,112.84,Net Banking
+ORD00975,23-11-2026,CUST0009,Wireless Mouse,Electronics,West,Mumbai,3,19.79,5,56.4,Card
+ORD00998,23-11-2026,CUST0080,Storage Box,Home & Kitchen,South,Kochi,8,15.42,10,111.02,Card
+ORD00004,25-11-2026,CUST0117,Keyboard,Electronics,North,Jaipur,6,33.43,0,200.58,UPI
+ORD00328,26-11-2026,CUST0075,Bluetooth Speaker,Electronics,West,Pune,4,39.69,0,158.76,UPI
+ORD00388,26-11-2026,CUST0216,Jeans,Clothing,South,Bengaluru,1,40.32,0,40.32,UPI
+ORD00510,26-11-2026,CUST0210,Notebook,Stationery,West,Pune,5,3.7,5,17.57,UPI
+ORD00743,27-11-2026,CUST0136,USB-C Hub,Electronics,East,Kolkata,2,43.88,10,78.98,UPI
+ORD00977,27-11-2026,CUST0160,Hoodie,Clothing,West,Surat,2,33.11,0,66.22,Net Banking
+ORD00153,28-11-2026,CUST0101,Cotton T-Shirt,Clothing,West,Pune,2,15.45,0,30.9,Cash
+ORD00963,29-11-2026,CUST0083,Storage Box,Home & Kitchen,West,Mumbai,1,16.25,10,14.62,Card
+ORD00090,30-11-2026,CUST0139,Ball Pen Pack,Stationery,North,Delhi,2,2.93,0,5.86,Cash
+ORD00066,01-12-2026,CUST0144,Desk Organizer,Stationery,West,Ahmedabad,2,12.55,10,22.59,UPI
+ORD00160,02-12-2026,CUST0068,Notebook,Stationery,East,Kolkata,1,3.3,10,2.97,Cash
+ORD00707,04-12-2026,CUST0196,Storage Box,Home & Kitchen,North,Jaipur,3,16.77,5,47.79,Card
+ORD00333,06-12-2026,CUST0125,Desk Organizer,Stationery,West,Mumbai,1,11.42,5,10.85,Card
+ORD00556,06-12-2026,CUST0036,Coffee Mug,Home & Kitchen,West,Pune,5,10.15,0,50.75,Card
+ORD00538,07-12-2026,CUST0015,Bluetooth Speaker,Electronics,West,Ahmedabad,2,36.43,0,72.86,Cash
+ORD00078,08-12-2026,CUST0036,Casual Shoes,Footwear,South,Hyderabad,3,56.93,20,136.63,UPI
+ORD00566,08-12-2026,CUST0079,Headphones,Electronics,North,Jaipur,8,55.28,0,442.24,UPI
+ORD00951,08-12-2026,CUST0095,Coffee Mug,Home & Kitchen,South,Kochi,3,9.54,5,27.19,Card
+ORD00343,09-12-2026,CUST0139,Bluetooth Speaker,Electronics,North,Jaipur,1,37.06,0,37.06,Card
+ORD00389,09-12-2026,CUST0202,Wrist Watch,Accessories,North,Lucknow,1,75.68,5,71.9,UPI
+ORD00738,09-12-2026,CUST0163,Yoga Mat,Sports,West,Pune,6,20.68,0,124.08,Cash
+ORD00883,09-12-2026,CUST0108,Headphones,Electronics,North,Lucknow,4,57.67,0,230.68,UPI
+ORD00848,10-12-2026,CUST0067,USB-C Hub,Electronics,West,Surat,1,43.63,0,43.63,Card
+ORD00232,11-12-2026,CUST0203,Desk Organizer,Stationery,North,Chandigarh,1,11.44,5,10.87,UPI
+ORD00590,13-12-2026,CUST0200,Backpack,Accessories,North,Chandigarh,1,28.08,5,26.68,Net Banking
+ORD00670,13-12-2026,CUST0215,Hoodie,Clothing,South,Chennai,2,33.8,5,64.22,Card
+ORD00418,15-12-2026,CUST0015,Hoodie,Clothing,South,Hyderabad,1,33.1,10,29.79,Card
+ORD00933,15-12-2026,CUST0021,USB-C Hub,Electronics,North,Delhi,2,41.59,5,79.02,UPI
